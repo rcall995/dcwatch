@@ -1,5 +1,28 @@
 [
   {
+    "id": "a6ac6c8efe6c4e59",
+    "politician": "Alan Armstrong",
+    "party": "",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "WMB",
+    "asset_description": "Williams Companies, Inc. (The) Common StockOption Type: CallStrike price:$80.00Expires:2026-12-18",
+    "asset_type": "stock",
+    "tx_type": "sale_full",
+    "tx_date": "2026-09-08",
+    "disclosure_date": "",
+    "amount_low": 250001,
+    "amount_high": 500000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/6aa5ccb2-ff27-491a-9314-778b9ab37964/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 375000,
+    "price_at_trade": 74.15,
+    "current_price": 73.83,
+    "est_return": 0.43
+  },
+  {
     "id": "8d1011ad128d3912",
     "politician": "Alan Armstrong",
     "party": "",
@@ -456,8 +479,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 73.24,
-    "current_price": 72.29,
-    "est_return": -1.3
+    "current_price": 73.83,
+    "est_return": 0.81
   },
   {
     "id": "b70bdc68c88112ed",
@@ -525,31 +548,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 75.13,
-    "current_price": 72.29,
-    "est_return": -3.78
-  },
-  {
-    "id": "a6ac6c8efe6c4e59",
-    "politician": "Alan Armstrong",
-    "party": "",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "WMB",
-    "asset_description": "Williams Companies, Inc. (The) Common StockOption Type: CallStrike price:$80.00Expires:2026-12-18",
-    "asset_type": "stock",
-    "tx_type": "sale_full",
-    "tx_date": "2026-09-08",
-    "disclosure_date": "",
-    "amount_low": 250001,
-    "amount_high": 500000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/6aa5ccb2-ff27-491a-9314-778b9ab37964/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 375000,
-    "price_at_trade": 74.15,
-    "current_price": 72.29,
-    "est_return": 2.51
+    "current_price": 73.83,
+    "est_return": -1.73
   },
   {
     "id": "6428ee2f4452653e",
@@ -640,8 +640,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 7.05,
-    "current_price": 3.38,
-    "est_return": 52.06
+    "current_price": 3.34,
+    "est_return": 52.62
   },
   {
     "id": "e9a75462c58cde24",
@@ -663,8 +663,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 6.96,
-    "current_price": 3.38,
-    "est_return": 51.44
+    "current_price": 3.34,
+    "est_return": 52.01
   },
   {
     "id": "d7ff6b5acbd03ad5",
@@ -686,8 +686,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 7.05,
-    "current_price": 3.38,
-    "est_return": 52.06
+    "current_price": 3.34,
+    "est_return": 52.62
   },
   {
     "id": "769f548c313e572d",
@@ -709,8 +709,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 6.96,
-    "current_price": 3.38,
-    "est_return": 51.44
+    "current_price": 3.34,
+    "est_return": 52.01
   },
   {
     "id": "5033b7b8adc6773f",
@@ -732,8 +732,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 6.82,
-    "current_price": 3.38,
-    "est_return": 50.44
+    "current_price": 3.34,
+    "est_return": 51.03
   },
   {
     "id": "dbe94fcdd2849192",
@@ -916,8 +916,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 6.94,
-    "current_price": 3.38,
-    "est_return": 51.3
+    "current_price": 3.34,
+    "est_return": 51.87
   },
   {
     "id": "6d9d4e26644bf1ef",
@@ -1606,8 +1606,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 217.55,
-    "current_price": 151.72,
-    "est_return": 30.26
+    "current_price": 150.57,
+    "est_return": 30.79
   },
   {
     "id": "67ea657fd8ea68d8",
@@ -1629,8 +1629,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 76.29,
-    "current_price": 60.2,
-    "est_return": 21.09
+    "current_price": 59.78,
+    "est_return": 21.64
   },
   {
     "id": "3e47742348452373",
@@ -1652,8 +1652,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 273.72,
-    "current_price": 278.6,
-    "est_return": -1.78
+    "current_price": 281.0,
+    "est_return": -2.66
   },
   {
     "id": "d09e65d1a9b7f5fe",
@@ -1675,8 +1675,8 @@
     "days_late": 0,
     "est_position": 175000,
     "price_at_trade": 278.09,
-    "current_price": 262.47,
-    "est_return": 5.62
+    "current_price": 258.78,
+    "est_return": 6.94
   },
   {
     "id": "2462861085bf0874",
@@ -1698,8 +1698,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 221.2,
-    "current_price": 164.66,
-    "est_return": 25.56
+    "current_price": 176.94,
+    "est_return": 20.01
   },
   {
     "id": "d63cfb5072733957",
@@ -1721,8 +1721,146 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 31.92,
-    "current_price": 25.57,
-    "est_return": 19.89
+    "current_price": 25.3,
+    "est_return": 20.74
+  },
+  {
+    "id": "c4494d132f7c36ca",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "CMBS",
+    "asset_description": "iShares CMBS ETF",
+    "asset_type": "stock",
+    "tx_type": "sale_partial",
+    "tx_date": "2026-10-21",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": 47.39,
+    "current_price": 47.52,
+    "est_return": -0.27
+  },
+  {
+    "id": "672b5d8edfc7f653",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "TLH",
+    "asset_description": "iShares 10-20 Year Treasury Bond ETF",
+    "asset_type": "stock",
+    "tx_type": "sale_partial",
+    "tx_date": "2026-10-21",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": 93.83,
+    "current_price": 94.03,
+    "est_return": -0.21
+  },
+  {
+    "id": "b398afdcc4c3b686",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "IVV",
+    "asset_description": "iShares Core S&P 500 ETF",
+    "asset_type": "stock",
+    "tx_type": "sale_partial",
+    "tx_date": "2026-08-27",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": 769.65,
+    "current_price": 742.5,
+    "est_return": 3.53
+  },
+  {
+    "id": "64b63ee04b43360a",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "JNJ",
+    "asset_description": "Johnson & Johnson Common Stock",
+    "asset_type": "stock",
+    "tx_type": "sale_partial",
+    "tx_date": "2026-08-20",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": 273.41,
+    "current_price": 264.38,
+    "est_return": 3.3
+  },
+  {
+    "id": "d6c607e21faa6e3c",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "WWSYX",
+    "asset_description": "Westwood Quality SmallCap Fund - Westwood Quality SmallCap Fund Ultra Shares",
+    "asset_type": "stock",
+    "tx_type": "sale_full",
+    "tx_date": "2026-08-19",
+    "disclosure_date": "",
+    "amount_low": 15001,
+    "amount_high": 50000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 32500,
+    "price_at_trade": 22.16,
+    "current_price": 20.17,
+    "est_return": 8.98
+  },
+  {
+    "id": "2ddc86418cf81c91",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "CEG",
+    "asset_description": "Constellation Energy Corporation - Common Stock When-Issued",
+    "asset_type": "stock",
+    "tx_type": "sale_partial",
+    "tx_date": "2026-08-13",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": 278.21,
+    "current_price": 263.5,
+    "est_return": 5.29
   },
   {
     "id": "aac606097f3bfd9b",
@@ -1744,8 +1882,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 106.43,
-    "current_price": 101.44,
-    "est_return": -4.69
+    "current_price": 109.06,
+    "est_return": 2.47
   },
   {
     "id": "cb72f214f985916d",
@@ -1767,8 +1905,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 55.61,
-    "current_price": 59.34,
-    "est_return": 6.71
+    "current_price": 59.6,
+    "est_return": 7.17
   },
   {
     "id": "53b1b1b9a3650bea",
@@ -1813,8 +1951,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 44.65,
-    "current_price": 43.69,
-    "est_return": -2.15
+    "current_price": 43.72,
+    "est_return": -2.08
   },
   {
     "id": "0035d4cf5bedc9d7",
@@ -1836,8 +1974,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 44.09,
-    "current_price": 42.83,
-    "est_return": -2.86
+    "current_price": 42.84,
+    "est_return": -2.84
   },
   {
     "id": "cb76d8ef46ae8e10",
@@ -1859,8 +1997,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 47.71,
-    "current_price": 46.97,
-    "est_return": -1.55
+    "current_price": 46.95,
+    "est_return": -1.59
   },
   {
     "id": "3f8aac3df1675af8",
@@ -1882,8 +2020,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 92.53,
-    "current_price": 90.48,
-    "est_return": -2.22
+    "current_price": 90.54,
+    "est_return": -2.15
   },
   {
     "id": "19f2556dff3ae27f",
@@ -1905,8 +2043,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 92.16,
-    "current_price": 90.41,
-    "est_return": -1.9
+    "current_price": 90.39,
+    "est_return": -1.92
   },
   {
     "id": "7201a7b4ad34fb3a",
@@ -1928,8 +2066,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 96.52,
-    "current_price": 94.04,
-    "est_return": -2.57
+    "current_price": 94.03,
+    "est_return": -2.58
   },
   {
     "id": "91b22142560fa2ad",
@@ -1951,261 +2089,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 48.0,
-    "current_price": 47.37,
-    "est_return": -1.31
-  },
-  {
-    "id": "87c5cf0df0103ca3",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "APTV",
-    "asset_description": "Aptiv PLC Ordinary Shares",
-    "asset_type": "stock",
-    "tx_type": "sale_partial",
-    "tx_date": "2026-09-25",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": 43.58,
-    "current_price": 37.21,
-    "est_return": 14.62
-  },
-  {
-    "id": "5235e4e27d71e073",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "MU",
-    "asset_description": "Micron Technology, Inc. - Common Stock",
-    "asset_type": "stock",
-    "tx_type": "sale_partial",
-    "tx_date": "2026-09-24",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": 1071.88,
-    "current_price": 719.51,
-    "est_return": 32.87
-  },
-  {
-    "id": "5fd589b2094f12bf",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "TLH",
-    "asset_description": "iShares 10-20 Year Treasury Bond ETF",
-    "asset_type": "stock",
-    "tx_type": "sale_partial",
-    "tx_date": "2026-09-21",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": 95.42,
-    "current_price": 94.04,
-    "est_return": 1.45
-  },
-  {
-    "id": "d0952fb8ffc09049",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "VEA",
-    "asset_description": "Vanguard Developed Markets Index Fund - ETF Shares",
-    "asset_type": "stock",
-    "tx_type": "sale_partial",
-    "tx_date": "2026-09-09",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": 73.45,
-    "current_price": 68.19,
-    "est_return": 7.16
-  },
-  {
-    "id": "540048803632f9bb",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "SPYM",
-    "asset_description": "Tradr 2X Long SPY Monthly ETF",
-    "asset_type": "stock",
-    "tx_type": "sale_partial",
-    "tx_date": "2026-09-09",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": 90.17,
-    "current_price": 86.97,
-    "est_return": 3.55
-  },
-  {
-    "id": "232f53bf53c5702c",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "EFA",
-    "asset_description": "iShares MSCI EAFE ETF",
-    "asset_type": "stock",
-    "tx_type": "sale_partial",
-    "tx_date": "2026-09-09",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": 107.76,
-    "current_price": 101.86,
-    "est_return": 5.48
-  },
-  {
-    "id": "c9d4c3b0601ad405",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "MU",
-    "asset_description": "Micron Technology, Inc. - Common Stock",
-    "asset_type": "stock",
-    "tx_type": "sale_partial",
-    "tx_date": "2026-09-09",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": 1000.26,
-    "current_price": 719.51,
-    "est_return": 28.07
-  },
-  {
-    "id": "b398afdcc4c3b686",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "IVV",
-    "asset_description": "iShares Core S&P 500 ETF",
-    "asset_type": "stock",
-    "tx_type": "sale_partial",
-    "tx_date": "2026-08-27",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": 769.65,
-    "current_price": 742.19,
-    "est_return": 3.57
-  },
-  {
-    "id": "64b63ee04b43360a",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "JNJ",
-    "asset_description": "Johnson & Johnson Common Stock",
-    "asset_type": "stock",
-    "tx_type": "sale_partial",
-    "tx_date": "2026-08-20",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": 273.41,
-    "current_price": 267.53,
-    "est_return": 2.15
-  },
-  {
-    "id": "d6c607e21faa6e3c",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "WWSYX",
-    "asset_description": "Westwood Quality SmallCap Fund - Westwood Quality SmallCap Fund Ultra Shares",
-    "asset_type": "stock",
-    "tx_type": "sale_full",
-    "tx_date": "2026-08-19",
-    "disclosure_date": "",
-    "amount_low": 15001,
-    "amount_high": 50000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 32500,
-    "price_at_trade": 22.16,
-    "current_price": 20.22,
-    "est_return": 8.75
-  },
-  {
-    "id": "2ddc86418cf81c91",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "CEG",
-    "asset_description": "Constellation Energy Corporation - Common Stock When-Issued",
-    "asset_type": "stock",
-    "tx_type": "sale_partial",
-    "tx_date": "2026-08-13",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": 278.21,
-    "current_price": 261.14,
-    "est_return": 6.14
+    "current_price": 47.52,
+    "est_return": -1.0
   },
   {
     "id": "5e92aea56720dda1",
@@ -2227,8 +2112,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 72.36,
-    "current_price": 78.88,
-    "est_return": 9.01
+    "current_price": 78.42,
+    "est_return": 8.37
   },
   {
     "id": "d5674887719777c6",
@@ -2250,8 +2135,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 90.54,
-    "current_price": 86.97,
-    "est_return": -3.94
+    "current_price": 87.0,
+    "est_return": -3.91
   },
   {
     "id": "ded12584ebb30cbe",
@@ -2273,8 +2158,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 147.92,
-    "current_price": 138.77,
-    "est_return": -6.19
+    "current_price": 138.9,
+    "est_return": -6.1
   },
   {
     "id": "6a6dcc0cdc2d026c",
@@ -2296,8 +2181,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 126.06,
-    "current_price": 118.96,
-    "est_return": -5.63
+    "current_price": 118.23,
+    "est_return": -6.21
   },
   {
     "id": "2d26111aa4bf56ad",
@@ -2319,8 +2204,169 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 226.77,
-    "current_price": 151.82,
-    "est_return": -33.05
+    "current_price": 153.22,
+    "est_return": -32.43
+  },
+  {
+    "id": "87c5cf0df0103ca3",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "APTV",
+    "asset_description": "Aptiv PLC Ordinary Shares",
+    "asset_type": "stock",
+    "tx_type": "sale_partial",
+    "tx_date": "2026-09-25",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": 43.58,
+    "current_price": 38.06,
+    "est_return": 12.67
+  },
+  {
+    "id": "5235e4e27d71e073",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "MU",
+    "asset_description": "Micron Technology, Inc. - Common Stock",
+    "asset_type": "stock",
+    "tx_type": "sale_partial",
+    "tx_date": "2026-09-24",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": 1071.88,
+    "current_price": 761.1,
+    "est_return": 28.99
+  },
+  {
+    "id": "5fd589b2094f12bf",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "TLH",
+    "asset_description": "iShares 10-20 Year Treasury Bond ETF",
+    "asset_type": "stock",
+    "tx_type": "sale_partial",
+    "tx_date": "2026-09-21",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": 95.42,
+    "current_price": 94.03,
+    "est_return": 1.46
+  },
+  {
+    "id": "d0952fb8ffc09049",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "VEA",
+    "asset_description": "Vanguard Developed Markets Index Fund - ETF Shares",
+    "asset_type": "stock",
+    "tx_type": "sale_partial",
+    "tx_date": "2026-09-09",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": 73.45,
+    "current_price": 68.45,
+    "est_return": 6.81
+  },
+  {
+    "id": "540048803632f9bb",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "SPYM",
+    "asset_description": "Tradr 2X Long SPY Monthly ETF",
+    "asset_type": "stock",
+    "tx_type": "sale_partial",
+    "tx_date": "2026-09-09",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": 90.17,
+    "current_price": 87.0,
+    "est_return": 3.52
+  },
+  {
+    "id": "232f53bf53c5702c",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "EFA",
+    "asset_description": "iShares MSCI EAFE ETF",
+    "asset_type": "stock",
+    "tx_type": "sale_partial",
+    "tx_date": "2026-09-09",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": 107.76,
+    "current_price": 102.01,
+    "est_return": 5.34
+  },
+  {
+    "id": "c9d4c3b0601ad405",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "MU",
+    "asset_description": "Micron Technology, Inc. - Common Stock",
+    "asset_type": "stock",
+    "tx_type": "sale_partial",
+    "tx_date": "2026-09-09",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": 1000.26,
+    "current_price": 761.1,
+    "est_return": 23.91
   },
   {
     "id": "9f20e3c1e9b48d09",
@@ -2342,8 +2388,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 44.84,
-    "current_price": 44.84,
-    "est_return": 0.0
+    "current_price": 44.88,
+    "est_return": 0.09
   },
   {
     "id": "62f082026755028b",
@@ -2365,54 +2411,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 90.2,
-    "current_price": 90.48,
-    "est_return": 0.31
-  },
-  {
-    "id": "c4494d132f7c36ca",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "CMBS",
-    "asset_description": "iShares CMBS ETF",
-    "asset_type": "stock",
-    "tx_type": "sale_partial",
-    "tx_date": "2026-10-21",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": 47.39,
-    "current_price": 47.37,
-    "est_return": 0.04
-  },
-  {
-    "id": "672b5d8edfc7f653",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "TLH",
-    "asset_description": "iShares 10-20 Year Treasury Bond ETF",
-    "asset_type": "stock",
-    "tx_type": "sale_partial",
-    "tx_date": "2026-10-21",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": 93.83,
-    "current_price": 94.04,
-    "est_return": -0.22
+    "current_price": 90.54,
+    "est_return": 0.38
   },
   {
     "id": "17461c057c5b1174",
@@ -2434,8 +2434,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 79.08,
-    "current_price": 78.0,
-    "est_return": 1.37
+    "current_price": 78.59,
+    "est_return": 0.62
   },
   {
     "id": "0f0b1d539b065788",
@@ -2457,8 +2457,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 531.87,
-    "current_price": 476.54,
-    "est_return": 10.4
+    "current_price": 467.11,
+    "est_return": 12.18
   },
   {
     "id": "51555dde8d3bb38e",
@@ -2480,8 +2480,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 694.25,
-    "current_price": 646.3,
-    "est_return": 6.91
+    "current_price": 627.51,
+    "est_return": 9.61
   },
   {
     "id": "19b0f6abe00c1ddb",
@@ -2503,8 +2503,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 339.5,
-    "current_price": 350.95,
-    "est_return": -3.37
+    "current_price": 346.85,
+    "est_return": -2.16
   },
   {
     "id": "ffdcc384ba419274",
@@ -2526,8 +2526,31 @@
     "days_late": 0,
     "est_position": 375000,
     "price_at_trade": 926.81,
-    "current_price": 846.95,
-    "est_return": 8.62
+    "current_price": 842.57,
+    "est_return": 9.09
+  },
+  {
+    "id": "4c6bd7ec7749a3eb",
+    "politician": "John Fetterman",
+    "party": "D",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "",
+    "asset_description": "TRANSCANADA PIPELINES LTD SER 2026-ARate/Coupon:6.125%Matures:2056-10-17",
+    "asset_type": "stock",
+    "tx_type": "purchase",
+    "tx_date": "2026-08-18",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Child",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/a0431e36-2161-4e97-b99a-74a966d7193a/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": null,
+    "current_price": null,
+    "est_return": null
   },
   {
     "id": "0eb8f25e452c2917",
@@ -2576,29 +2599,6 @@
     "est_return": null
   },
   {
-    "id": "4c6bd7ec7749a3eb",
-    "politician": "John Fetterman",
-    "party": "D",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "",
-    "asset_description": "TRANSCANADA PIPELINES LTD SER 2026-ARate/Coupon:6.125%Matures:2056-10-17",
-    "asset_type": "stock",
-    "tx_type": "purchase",
-    "tx_date": "2026-08-18",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Child",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/a0431e36-2161-4e97-b99a-74a966d7193a/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": null,
-    "current_price": null,
-    "est_return": null
-  },
-  {
     "id": "0f13147e43db934f",
     "politician": "John W Hickenlooper",
     "party": "D",
@@ -2618,8 +2618,8 @@
     "days_late": 0,
     "est_position": 175000,
     "price_at_trade": 108.01,
-    "current_price": 110.5,
-    "est_return": -2.31
+    "current_price": 109.79,
+    "est_return": -1.65
   },
   {
     "id": "e6303f412f7f74a1",
@@ -2641,8 +2641,8 @@
     "days_late": 0,
     "est_position": 75000,
     "price_at_trade": 33.13,
-    "current_price": 33.33,
-    "est_return": -0.6
+    "current_price": 33.37,
+    "est_return": -0.72
   },
   {
     "id": "7a8b3c0a6ddc4754",
@@ -2664,8 +2664,8 @@
     "days_late": 0,
     "est_position": 175000,
     "price_at_trade": 28.44,
-    "current_price": 33.33,
-    "est_return": -17.19
+    "current_price": 33.37,
+    "est_return": -17.33
   },
   {
     "id": "5b2bd8683edf9f03",
@@ -2733,8 +2733,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 86.39,
-    "current_price": 81.86,
-    "est_return": -5.24
+    "current_price": 81.06,
+    "est_return": -6.17
   },
   {
     "id": "ca9cfe6ec008a016",
@@ -3262,8 +3262,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 181.6,
-    "current_price": 151.72,
-    "est_return": -16.45
+    "current_price": 150.57,
+    "est_return": -17.09
   },
   {
     "id": "f551715b177a7a29",
@@ -3285,8 +3285,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 186.64,
-    "current_price": 151.72,
-    "est_return": -18.71
+    "current_price": 150.57,
+    "est_return": -19.33
   },
   {
     "id": "e0b3ad397ad32ab9",
@@ -3308,8 +3308,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 177.78,
-    "current_price": 151.72,
-    "est_return": -14.66
+    "current_price": 150.57,
+    "est_return": -15.31
   },
   {
     "id": "8282d3271f7ac402",
@@ -3331,8 +3331,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 533.69,
-    "current_price": 476.54,
-    "est_return": 10.71
+    "current_price": 467.11,
+    "est_return": 12.48
   },
   {
     "id": "d4eb9245ec6ec0ba",
@@ -3354,8 +3354,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 426.11,
-    "current_price": 482.4,
-    "est_return": -13.21
+    "current_price": 477.52,
+    "est_return": -12.06
   },
   {
     "id": "d7794fe2ce1b1137",
@@ -3377,8 +3377,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 362.06,
-    "current_price": 325.1,
-    "est_return": 10.21
+    "current_price": 320.91,
+    "est_return": 11.37
   },
   {
     "id": "396f1366c27c7874",
@@ -3400,8 +3400,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 356.5,
-    "current_price": 351.77,
-    "est_return": 1.33
+    "current_price": 365.89,
+    "est_return": -2.63
   },
   {
     "id": "6525d5b8baec11e7",
@@ -3423,7 +3423,7 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 378.75,
-    "current_price": 433.11,
-    "est_return": -14.35
+    "current_price": 430.33,
+    "est_return": -13.62
   }
 ]
