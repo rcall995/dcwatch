@@ -19,8 +19,8 @@
     "days_late": 0,
     "est_position": 375000,
     "price_at_trade": 926.81,
-    "current_price": 842.57,
-    "est_return": 9.09
+    "current_price": 819.5,
+    "est_return": 11.58
   },
   {
     "id": "0f13147e43db934f",
@@ -42,8 +42,8 @@
     "days_late": 0,
     "est_position": 175000,
     "price_at_trade": 108.01,
-    "current_price": 109.79,
-    "est_return": -1.65
+    "current_price": 110.75,
+    "est_return": -2.54
   },
   {
     "id": "e0b3ad397ad32ab9",
@@ -65,8 +65,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 177.78,
-    "current_price": 150.57,
-    "est_return": -15.31
+    "current_price": 151.42,
+    "est_return": -14.83
   },
   {
     "id": "f551715b177a7a29",
@@ -88,8 +88,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 186.64,
-    "current_price": 150.57,
-    "est_return": -19.33
+    "current_price": 151.42,
+    "est_return": -18.87
   },
   {
     "id": "19233975662e3562",
@@ -111,8 +111,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 181.6,
-    "current_price": 150.57,
-    "est_return": -17.09
+    "current_price": 151.42,
+    "est_return": -16.62
   },
   {
     "id": "9c35d23e18466b54",
@@ -134,8 +134,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 6.94,
-    "current_price": 3.34,
-    "est_return": 51.87
+    "current_price": 3.21,
+    "est_return": 53.75
   },
   {
     "id": "e6303f412f7f74a1",
@@ -157,8 +157,8 @@
     "days_late": 0,
     "est_position": 75000,
     "price_at_trade": 33.13,
-    "current_price": 33.37,
-    "est_return": -0.72
+    "current_price": 33.6,
+    "est_return": -1.42
   },
   {
     "id": "7a8b3c0a6ddc4754",
@@ -180,8 +180,8 @@
     "days_late": 0,
     "est_position": 175000,
     "price_at_trade": 28.44,
-    "current_price": 33.37,
-    "est_return": -17.33
+    "current_price": 33.6,
+    "est_return": -18.14
   },
   {
     "id": "c4494d132f7c36ca",
@@ -203,8 +203,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 47.39,
-    "current_price": 47.52,
-    "est_return": -0.27
+    "current_price": 47.47,
+    "est_return": -0.17
   },
   {
     "id": "672b5d8edfc7f653",
@@ -226,8 +226,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 93.83,
-    "current_price": 94.03,
-    "est_return": -0.21
+    "current_price": 94.73,
+    "est_return": -0.96
   },
   {
     "id": "9f20e3c1e9b48d09",
@@ -249,8 +249,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 44.84,
-    "current_price": 44.88,
-    "est_return": 0.09
+    "current_price": 44.9,
+    "est_return": 0.13
   },
   {
     "id": "62f082026755028b",
@@ -272,8 +272,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 90.2,
-    "current_price": 90.54,
-    "est_return": 0.38
+    "current_price": 91.03,
+    "est_return": 0.92
   },
   {
     "id": "17461c057c5b1174",
@@ -295,8 +295,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 79.08,
-    "current_price": 78.59,
-    "est_return": 0.62
+    "current_price": 81.5,
+    "est_return": -3.06
   },
   {
     "id": "0f0b1d539b065788",
@@ -318,8 +318,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 531.87,
-    "current_price": 467.11,
-    "est_return": 12.18
+    "current_price": 450.0,
+    "est_return": 15.39
   },
   {
     "id": "51555dde8d3bb38e",
@@ -341,8 +341,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 694.25,
-    "current_price": 627.51,
-    "est_return": 9.61
+    "current_price": 625.7,
+    "est_return": 9.87
   },
   {
     "id": "19b0f6abe00c1ddb",
@@ -364,8 +364,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 339.5,
-    "current_price": 346.85,
-    "est_return": -2.16
+    "current_price": 345.87,
+    "est_return": -1.88
   },
   {
     "id": "8282d3271f7ac402",
@@ -387,8 +387,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 533.69,
-    "current_price": 467.11,
-    "est_return": 12.48
+    "current_price": 450.0,
+    "est_return": 15.68
   },
   {
     "id": "d4eb9245ec6ec0ba",
@@ -410,8 +410,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 426.11,
-    "current_price": 477.52,
-    "est_return": -12.06
+    "current_price": 485.35,
+    "est_return": -13.9
   },
   {
     "id": "87c5cf0df0103ca3",
@@ -433,8 +433,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 43.58,
-    "current_price": 38.06,
-    "est_return": 12.67
+    "current_price": 37.98,
+    "est_return": 12.85
   },
   {
     "id": "aac606097f3bfd9b",
@@ -456,8 +456,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 106.43,
-    "current_price": 109.06,
-    "est_return": 2.47
+    "current_price": 109.46,
+    "est_return": 2.85
   },
   {
     "id": "cb72f214f985916d",
@@ -479,8 +479,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 55.61,
-    "current_price": 59.6,
-    "est_return": 7.17
+    "current_price": 60.25,
+    "est_return": 8.34
   },
   {
     "id": "5235e4e27d71e073",
@@ -502,8 +502,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 1071.88,
-    "current_price": 761.1,
-    "est_return": 28.99
+    "current_price": 727.08,
+    "est_return": 32.17
   },
   {
     "id": "5033b7b8adc6773f",
@@ -525,8 +525,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 6.82,
-    "current_price": 3.34,
-    "est_return": 51.03
+    "current_price": 3.21,
+    "est_return": 52.93
   },
   {
     "id": "87bb338050e5f8bf",
@@ -548,8 +548,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 7.05,
-    "current_price": 3.34,
-    "est_return": 52.62
+    "current_price": 3.21,
+    "est_return": 54.47
   },
   {
     "id": "d7ff6b5acbd03ad5",
@@ -571,8 +571,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 7.05,
-    "current_price": 3.34,
-    "est_return": 52.62
+    "current_price": 3.21,
+    "est_return": 54.47
   },
   {
     "id": "53b1b1b9a3650bea",
@@ -594,8 +594,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 48.24,
-    "current_price": 48.26,
-    "est_return": 0.04
+    "current_price": 48.34,
+    "est_return": 0.21
   },
   {
     "id": "5fd589b2094f12bf",
@@ -617,8 +617,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 95.42,
-    "current_price": 94.03,
-    "est_return": 1.46
+    "current_price": 94.73,
+    "est_return": 0.72
   },
   {
     "id": "e9a75462c58cde24",
@@ -640,8 +640,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 6.96,
-    "current_price": 3.34,
-    "est_return": 52.01
+    "current_price": 3.21,
+    "est_return": 53.88
   },
   {
     "id": "769f548c313e572d",
@@ -663,8 +663,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 6.96,
-    "current_price": 3.34,
-    "est_return": 52.01
+    "current_price": 3.21,
+    "est_return": 53.88
   },
   {
     "id": "98b39ea9f99f8242",
@@ -686,8 +686,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 44.65,
-    "current_price": 43.72,
-    "est_return": -2.08
+    "current_price": 43.83,
+    "est_return": -1.84
   },
   {
     "id": "0035d4cf5bedc9d7",
@@ -709,8 +709,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 44.09,
-    "current_price": 42.84,
-    "est_return": -2.84
+    "current_price": 43.08,
+    "est_return": -2.29
   },
   {
     "id": "cb76d8ef46ae8e10",
@@ -732,8 +732,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 47.71,
-    "current_price": 46.95,
-    "est_return": -1.59
+    "current_price": 47.14,
+    "est_return": -1.19
   },
   {
     "id": "3f8aac3df1675af8",
@@ -755,8 +755,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 92.53,
-    "current_price": 90.54,
-    "est_return": -2.15
+    "current_price": 91.03,
+    "est_return": -1.62
   },
   {
     "id": "19f2556dff3ae27f",
@@ -778,8 +778,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 92.16,
-    "current_price": 90.39,
-    "est_return": -1.92
+    "current_price": 90.88,
+    "est_return": -1.39
   },
   {
     "id": "7201a7b4ad34fb3a",
@@ -801,8 +801,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 96.52,
-    "current_price": 94.03,
-    "est_return": -2.58
+    "current_price": 94.73,
+    "est_return": -1.85
   },
   {
     "id": "91b22142560fa2ad",
@@ -824,8 +824,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 48.0,
-    "current_price": 47.52,
-    "est_return": -1.0
+    "current_price": 47.47,
+    "est_return": -1.1
   },
   {
     "id": "d0952fb8ffc09049",
@@ -847,8 +847,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 73.45,
-    "current_price": 68.45,
-    "est_return": 6.81
+    "current_price": 67.93,
+    "est_return": 7.52
   },
   {
     "id": "540048803632f9bb",
@@ -870,8 +870,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 90.17,
-    "current_price": 87.0,
-    "est_return": 3.52
+    "current_price": 85.71,
+    "est_return": 4.95
   },
   {
     "id": "232f53bf53c5702c",
@@ -893,8 +893,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 107.76,
-    "current_price": 102.01,
-    "est_return": 5.34
+    "current_price": 101.56,
+    "est_return": 5.75
   },
   {
     "id": "c9d4c3b0601ad405",
@@ -916,8 +916,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 1000.26,
-    "current_price": 761.1,
-    "est_return": 23.91
+    "current_price": 727.08,
+    "est_return": 27.31
   },
   {
     "id": "a6ac6c8efe6c4e59",
@@ -939,8 +939,8 @@
     "days_late": 0,
     "est_position": 375000,
     "price_at_trade": 74.15,
-    "current_price": 73.83,
-    "est_return": 0.43
+    "current_price": 73.1,
+    "est_return": 1.42
   },
   {
     "id": "d7794fe2ce1b1137",
@@ -962,8 +962,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 362.06,
-    "current_price": 320.91,
-    "est_return": 11.37
+    "current_price": 317.85,
+    "est_return": 12.21
   },
   {
     "id": "396f1366c27c7874",
@@ -985,8 +985,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 356.5,
-    "current_price": 365.89,
-    "est_return": -2.63
+    "current_price": 350.09,
+    "est_return": 1.8
   },
   {
     "id": "6525d5b8baec11e7",
@@ -1008,8 +1008,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 378.75,
-    "current_price": 430.33,
-    "est_return": -13.62
+    "current_price": 430.97,
+    "est_return": -13.79
   },
   {
     "id": "b13634d3c6080af7",
@@ -1031,8 +1031,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 86.39,
-    "current_price": 81.06,
-    "est_return": -6.17
+    "current_price": 80.59,
+    "est_return": -6.71
   },
   {
     "id": "b398afdcc4c3b686",
@@ -1054,8 +1054,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 769.65,
-    "current_price": 742.5,
-    "est_return": 3.53
+    "current_price": 731.42,
+    "est_return": 4.97
   },
   {
     "id": "5e92aea56720dda1",
@@ -1077,8 +1077,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 72.36,
-    "current_price": 78.42,
-    "est_return": 8.37
+    "current_price": 79.24,
+    "est_return": 9.51
   },
   {
     "id": "2c295405a20a8ab1",
@@ -1100,8 +1100,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 73.24,
-    "current_price": 73.83,
-    "est_return": 0.81
+    "current_price": 73.1,
+    "est_return": -0.19
   },
   {
     "id": "64b63ee04b43360a",
@@ -1123,8 +1123,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 273.41,
-    "current_price": 264.38,
-    "est_return": 3.3
+    "current_price": 268.29,
+    "est_return": 1.87
   },
   {
     "id": "d5674887719777c6",
@@ -1146,7 +1146,7 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 90.54,
-    "current_price": 87.0,
-    "est_return": -3.91
+    "current_price": 85.71,
+    "est_return": -5.33
   }
 ]
