@@ -31,14 +31,14 @@
     "chamber": "senate",
     "total_trades": 7,
     "trades_with_returns": 6,
-    "est_return_1y": 16.71,
+    "est_return_1y": 17.68,
     "win_rate": 83.3,
     "unique_tickers": 6,
     "best_trade": {
       "ticker": "NVDA",
       "tx_type": "sale_full",
       "tx_date": "2026-08-11",
-      "est_return": 30.4,
+      "est_return": 36.19,
       "est_position": 32500
     },
     "worst_trade": {
@@ -296,21 +296,21 @@
     "chamber": "senate",
     "total_trades": 3,
     "trades_with_returns": 3,
-    "est_return_1y": -16.77,
+    "est_return_1y": -23.7,
     "win_rate": 0.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "NVDA",
       "tx_type": "purchase",
       "tx_date": "2026-11-09",
-      "est_return": -14.83,
+      "est_return": -21.92,
       "est_position": 8000
     },
     "worst_trade": {
       "ticker": "NVDA",
       "tx_type": "purchase",
       "tx_date": "2026-11-07",
-      "est_return": -18.87,
+      "est_return": -25.63,
       "est_position": 8000
     }
   }
