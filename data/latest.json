@@ -19,8 +19,8 @@
     "days_late": 0,
     "est_position": 375000,
     "price_at_trade": 926.81,
-    "current_price": 795.4,
-    "est_return": 14.18
+    "current_price": 814.84,
+    "est_return": 12.08
   },
   {
     "id": "0f13147e43db934f",
@@ -42,8 +42,8 @@
     "days_late": 0,
     "est_position": 175000,
     "price_at_trade": 108.01,
-    "current_price": 111.33,
-    "est_return": -3.07
+    "current_price": 112.6,
+    "est_return": -4.25
   },
   {
     "id": "e0b3ad397ad32ab9",
@@ -65,8 +65,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 177.78,
-    "current_price": 130.35,
-    "est_return": -26.68
+    "current_price": 151.42,
+    "est_return": -14.83
   },
   {
     "id": "f551715b177a7a29",
@@ -88,8 +88,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 186.64,
-    "current_price": 130.35,
-    "est_return": -30.16
+    "current_price": 151.42,
+    "est_return": -18.87
   },
   {
     "id": "19233975662e3562",
@@ -111,8 +111,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 181.6,
-    "current_price": 130.35,
-    "est_return": -28.22
+    "current_price": 151.42,
+    "est_return": -16.62
   },
   {
     "id": "9c35d23e18466b54",
@@ -134,8 +134,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 6.94,
-    "current_price": 3.19,
-    "est_return": 54.03
+    "current_price": 3.04,
+    "est_return": 56.2
   },
   {
     "id": "e6303f412f7f74a1",
@@ -157,8 +157,8 @@
     "days_late": 0,
     "est_position": 75000,
     "price_at_trade": 33.13,
-    "current_price": 32.52,
-    "est_return": 1.84
+    "current_price": 32.26,
+    "est_return": 2.63
   },
   {
     "id": "7a8b3c0a6ddc4754",
@@ -180,54 +180,8 @@
     "days_late": 0,
     "est_position": 175000,
     "price_at_trade": 28.44,
-    "current_price": 32.52,
-    "est_return": -14.35
-  },
-  {
-    "id": "c4494d132f7c36ca",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "CMBS",
-    "asset_description": "iShares CMBS ETF",
-    "asset_type": "stock",
-    "tx_type": "sale_partial",
-    "tx_date": "2026-10-21",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": 47.39,
-    "current_price": 47.52,
-    "est_return": -0.27
-  },
-  {
-    "id": "672b5d8edfc7f653",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "TLH",
-    "asset_description": "iShares 10-20 Year Treasury Bond ETF",
-    "asset_type": "stock",
-    "tx_type": "sale_partial",
-    "tx_date": "2026-10-21",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": 93.83,
-    "current_price": 95.1,
-    "est_return": -1.35
+    "current_price": 32.26,
+    "est_return": -13.43
   },
   {
     "id": "9f20e3c1e9b48d09",
@@ -249,8 +203,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 44.84,
-    "current_price": 44.78,
-    "est_return": -0.13
+    "current_price": 44.85,
+    "est_return": 0.02
   },
   {
     "id": "62f082026755028b",
@@ -272,8 +226,54 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 90.2,
-    "current_price": 91.13,
-    "est_return": 1.03
+    "current_price": 91.44,
+    "est_return": 1.37
+  },
+  {
+    "id": "c4494d132f7c36ca",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "CMBS",
+    "asset_description": "iShares CMBS ETF",
+    "asset_type": "stock",
+    "tx_type": "sale_partial",
+    "tx_date": "2026-10-21",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": 47.39,
+    "current_price": 47.66,
+    "est_return": -0.57
+  },
+  {
+    "id": "672b5d8edfc7f653",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "TLH",
+    "asset_description": "iShares 10-20 Year Treasury Bond ETF",
+    "asset_type": "stock",
+    "tx_type": "sale_partial",
+    "tx_date": "2026-10-21",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": 93.83,
+    "current_price": 95.59,
+    "est_return": -1.88
   },
   {
     "id": "17461c057c5b1174",
@@ -295,8 +295,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 79.08,
-    "current_price": 83.78,
-    "est_return": -5.94
+    "current_price": 83.38,
+    "est_return": -5.44
   },
   {
     "id": "0f0b1d539b065788",
@@ -318,8 +318,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 531.87,
-    "current_price": 471.22,
-    "est_return": 11.4
+    "current_price": 457.15,
+    "est_return": 14.05
   },
   {
     "id": "51555dde8d3bb38e",
@@ -341,8 +341,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 694.25,
-    "current_price": 664.28,
-    "est_return": 4.32
+    "current_price": 649.52,
+    "est_return": 6.44
   },
   {
     "id": "19b0f6abe00c1ddb",
@@ -364,8 +364,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 339.5,
-    "current_price": 351.97,
-    "est_return": -3.67
+    "current_price": 350.23,
+    "est_return": -3.16
   },
   {
     "id": "8282d3271f7ac402",
@@ -387,8 +387,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 533.69,
-    "current_price": 471.22,
-    "est_return": 11.71
+    "current_price": 457.15,
+    "est_return": 14.34
   },
   {
     "id": "d4eb9245ec6ec0ba",
@@ -410,8 +410,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 426.11,
-    "current_price": 482.31,
-    "est_return": -13.19
+    "current_price": 480.86,
+    "est_return": -12.85
   },
   {
     "id": "87c5cf0df0103ca3",
@@ -433,8 +433,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 43.58,
-    "current_price": 36.15,
-    "est_return": 17.05
+    "current_price": 36.67,
+    "est_return": 15.86
   },
   {
     "id": "5235e4e27d71e073",
@@ -456,8 +456,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 1071.88,
-    "current_price": 665.01,
-    "est_return": 37.96
+    "current_price": 732.29,
+    "est_return": 31.68
   },
   {
     "id": "aac606097f3bfd9b",
@@ -479,8 +479,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 106.43,
-    "current_price": 118.76,
-    "est_return": 11.59
+    "current_price": 120.32,
+    "est_return": 13.05
   },
   {
     "id": "cb72f214f985916d",
@@ -502,8 +502,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 55.61,
-    "current_price": 59.3,
-    "est_return": 6.64
+    "current_price": 58.97,
+    "est_return": 6.04
   },
   {
     "id": "5033b7b8adc6773f",
@@ -525,8 +525,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 6.82,
-    "current_price": 3.19,
-    "est_return": 53.23
+    "current_price": 3.04,
+    "est_return": 55.43
   },
   {
     "id": "87bb338050e5f8bf",
@@ -548,8 +548,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 7.05,
-    "current_price": 3.19,
-    "est_return": 54.75
+    "current_price": 3.04,
+    "est_return": 56.88
   },
   {
     "id": "d7ff6b5acbd03ad5",
@@ -571,8 +571,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 7.05,
-    "current_price": 3.19,
-    "est_return": 54.75
+    "current_price": 3.04,
+    "est_return": 56.88
   },
   {
     "id": "5fd589b2094f12bf",
@@ -594,8 +594,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 95.42,
-    "current_price": 95.1,
-    "est_return": 0.34
+    "current_price": 95.59,
+    "est_return": -0.18
   },
   {
     "id": "53b1b1b9a3650bea",
@@ -617,8 +617,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 48.24,
-    "current_price": 48.37,
-    "est_return": 0.27
+    "current_price": 48.39,
+    "est_return": 0.31
   },
   {
     "id": "e9a75462c58cde24",
@@ -640,8 +640,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 6.96,
-    "current_price": 3.19,
-    "est_return": 54.17
+    "current_price": 3.04,
+    "est_return": 56.32
   },
   {
     "id": "769f548c313e572d",
@@ -663,8 +663,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 6.96,
-    "current_price": 3.19,
-    "est_return": 54.17
+    "current_price": 3.04,
+    "est_return": 56.32
   },
   {
     "id": "d0952fb8ffc09049",
@@ -686,8 +686,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 73.45,
-    "current_price": 67.54,
-    "est_return": 8.05
+    "current_price": 67.92,
+    "est_return": 7.53
   },
   {
     "id": "540048803632f9bb",
@@ -709,8 +709,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 90.17,
-    "current_price": 85.01,
-    "est_return": 5.72
+    "current_price": 84.99,
+    "est_return": 5.74
   },
   {
     "id": "232f53bf53c5702c",
@@ -732,8 +732,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 107.76,
-    "current_price": 101.15,
-    "est_return": 6.13
+    "current_price": 101.45,
+    "est_return": 5.86
   },
   {
     "id": "c9d4c3b0601ad405",
@@ -755,8 +755,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 1000.26,
-    "current_price": 665.01,
-    "est_return": 33.52
+    "current_price": 732.29,
+    "est_return": 26.79
   },
   {
     "id": "98b39ea9f99f8242",
@@ -778,8 +778,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 44.65,
-    "current_price": 43.94,
-    "est_return": -1.59
+    "current_price": 44.03,
+    "est_return": -1.39
   },
   {
     "id": "0035d4cf5bedc9d7",
@@ -801,8 +801,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 44.09,
-    "current_price": 43.11,
-    "est_return": -2.22
+    "current_price": 43.21,
+    "est_return": -2.0
   },
   {
     "id": "cb76d8ef46ae8e10",
@@ -824,8 +824,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 47.71,
-    "current_price": 47.24,
-    "est_return": -0.99
+    "current_price": 47.35,
+    "est_return": -0.75
   },
   {
     "id": "3f8aac3df1675af8",
@@ -847,8 +847,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 92.53,
-    "current_price": 91.13,
-    "est_return": -1.51
+    "current_price": 91.44,
+    "est_return": -1.18
   },
   {
     "id": "19f2556dff3ae27f",
@@ -870,8 +870,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 92.16,
-    "current_price": 91.11,
-    "est_return": -1.14
+    "current_price": 91.43,
+    "est_return": -0.79
   },
   {
     "id": "7201a7b4ad34fb3a",
@@ -893,8 +893,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 96.52,
-    "current_price": 95.1,
-    "est_return": -1.47
+    "current_price": 95.59,
+    "est_return": -0.96
   },
   {
     "id": "91b22142560fa2ad",
@@ -916,8 +916,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 48.0,
-    "current_price": 47.52,
-    "est_return": -1.0
+    "current_price": 47.66,
+    "est_return": -0.71
   },
   {
     "id": "a6ac6c8efe6c4e59",
@@ -939,8 +939,8 @@
     "days_late": 0,
     "est_position": 375000,
     "price_at_trade": 74.15,
-    "current_price": 73.54,
-    "est_return": 0.82
+    "current_price": 72.93,
+    "est_return": 1.65
   },
   {
     "id": "d7794fe2ce1b1137",
@@ -962,8 +962,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 362.06,
-    "current_price": 307.95,
-    "est_return": 14.95
+    "current_price": 311.89,
+    "est_return": 13.86
   },
   {
     "id": "396f1366c27c7874",
@@ -985,8 +985,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 356.5,
-    "current_price": 338.9,
-    "est_return": 4.94
+    "current_price": 341.17,
+    "est_return": 4.3
   },
   {
     "id": "6525d5b8baec11e7",
@@ -1008,8 +1008,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 378.75,
-    "current_price": 434.6,
-    "est_return": -14.75
+    "current_price": 440.03,
+    "est_return": -16.18
   },
   {
     "id": "b13634d3c6080af7",
@@ -1031,8 +1031,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 86.39,
-    "current_price": 78.45,
-    "est_return": -9.19
+    "current_price": 79.31,
+    "est_return": -8.2
   },
   {
     "id": "b398afdcc4c3b686",
@@ -1054,8 +1054,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 769.65,
-    "current_price": 725.46,
-    "est_return": 5.74
+    "current_price": 725.34,
+    "est_return": 5.76
   },
   {
     "id": "5e92aea56720dda1",
@@ -1077,8 +1077,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 72.36,
-    "current_price": 74.68,
-    "est_return": 3.21
+    "current_price": 73.38,
+    "est_return": 1.41
   },
   {
     "id": "2c295405a20a8ab1",
@@ -1100,8 +1100,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 73.24,
-    "current_price": 73.54,
-    "est_return": 0.41
+    "current_price": 72.93,
+    "est_return": -0.42
   },
   {
     "id": "64b63ee04b43360a",
@@ -1123,8 +1123,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 273.41,
-    "current_price": 269.07,
-    "est_return": 1.59
+    "current_price": 264.48,
+    "est_return": 3.27
   },
   {
     "id": "d5674887719777c6",
@@ -1146,7 +1146,7 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 90.54,
-    "current_price": 85.01,
-    "est_return": -6.11
+    "current_price": 84.99,
+    "est_return": -6.13
   }
 ]
