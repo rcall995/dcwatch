@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-11T22:50:12.048993",
-  "total_trades_analyzed": 16,
+  "generated_at": "2026-12-12T21:31:38.565255",
+  "total_trades_analyzed": 18,
   "strategy_summary": {
     "current": {
-      "count": 16,
-      "win_rate": 68.8,
-      "avg_return": -1.58,
-      "median_return": 1.02
+      "count": 18,
+      "win_rate": 61.1,
+      "avg_return": -1.9,
+      "median_return": 1.0
     },
     "30d": {
-      "count": 11,
-      "win_rate": 81.8,
-      "avg_return": 1.07,
-      "median_return": 1.95
+      "count": 13,
+      "win_rate": 69.2,
+      "avg_return": 0.79,
+      "median_return": 1.72
     },
     "90d": {
       "count": 0,
@@ -23,16 +23,16 @@
   },
   "vs_benchmark": {
     "current": {
-      "copycat_avg": -1.58,
-      "spy_avg": -6.8,
-      "alpha": 5.21,
-      "beat_spy_pct": 75.0
+      "copycat_avg": -1.9,
+      "spy_avg": -6.9,
+      "alpha": 5.0,
+      "beat_spy_pct": 77.8
     },
     "30d": {
-      "copycat_avg": 1.07,
-      "spy_avg": -4.96,
-      "alpha": 6.03,
-      "beat_spy_pct": 90.9
+      "copycat_avg": 0.79,
+      "spy_avg": -4.22,
+      "alpha": 5.01,
+      "beat_spy_pct": 76.9
     },
     "90d": {
       "copycat_avg": 0.0,
@@ -42,10 +42,10 @@
     }
   },
   "politician_vs_copycat": {
-    "avg_politician_return": -5.61,
-    "avg_copycat_return": -1.58,
-    "avg_timing_cost": -4.52,
-    "pct_where_delay_hurt": 25.0
+    "avg_politician_return": -5.82,
+    "avg_copycat_return": -1.9,
+    "avg_timing_cost": -4.38,
+    "pct_where_delay_hurt": 22.2
   },
   "by_party": {
     "D": {
@@ -63,16 +63,16 @@
   },
   "by_amount": {
     "small": {
-      "count": 15,
-      "win_rate": 73.3,
-      "avg_return": -1.09,
-      "median_return": 1.03
+      "count": 16,
+      "win_rate": 68.8,
+      "avg_return": -1.3,
+      "median_return": 1.02
     },
     "medium": {
-      "count": 1,
+      "count": 2,
       "win_rate": 0.0,
-      "avg_return": -8.87,
-      "median_return": -8.87
+      "avg_return": -6.64,
+      "median_return": -6.64
     },
     "large": {
       "count": 0,
@@ -83,10 +83,10 @@
   },
   "by_year": [
     {
-      "count": 16,
-      "win_rate": 68.8,
-      "avg_return": -1.58,
-      "median_return": 1.02,
+      "count": 18,
+      "win_rate": 61.1,
+      "avg_return": -1.9,
+      "median_return": 1.0,
       "year": 2026
     }
   ],
@@ -99,10 +99,10 @@
       "bucket": "0-15d"
     },
     {
-      "count": 16,
-      "win_rate": 68.8,
-      "avg_return": -1.58,
-      "median_return": 1.02,
+      "count": 18,
+      "win_rate": 61.1,
+      "avg_return": -1.9,
+      "median_return": 1.0,
       "bucket": "16-30d"
     },
     {
@@ -285,38 +285,6 @@
     ],
     "worst": [
       {
-        "id": "cb76d8ef46ae8e10",
-        "politician": "John Boozman",
-        "party": "R",
-        "ticker": "XFIV",
-        "tx_date": "2026-09-09",
-        "disclosure_date": "2026-10-09",
-        "days_late": 30,
-        "price_at_trade": 47.71,
-        "price_at_disclosure": 46.69,
-        "current_price": 47.47,
-        "copycat_return_current": 1.67,
-        "spy_return_current": -8.87,
-        "alpha_current": 10.54,
-        "timing_cost": -2.14
-      },
-      {
-        "id": "98b39ea9f99f8242",
-        "politician": "John Boozman",
-        "party": "R",
-        "ticker": "GIGB",
-        "tx_date": "2026-09-09",
-        "disclosure_date": "2026-10-09",
-        "days_late": 30,
-        "price_at_trade": 44.65,
-        "price_at_disclosure": 43.59,
-        "current_price": 44.04,
-        "copycat_return_current": 1.03,
-        "spy_return_current": -8.87,
-        "alpha_current": 9.9,
-        "timing_cost": -2.37
-      },
-      {
         "id": "62f082026755028b",
         "politician": "John Boozman",
         "party": "R",
@@ -379,6 +347,38 @@
         "spy_return_current": -3.74,
         "alpha_current": 3.16,
         "timing_cost": 0.42
+      },
+      {
+        "id": "2c295405a20a8ab1",
+        "politician": "Alan Armstrong",
+        "party": "",
+        "ticker": "WMB",
+        "tx_date": "2026-08-20",
+        "disclosure_date": "2026-09-19",
+        "days_late": 30,
+        "price_at_trade": 73.24,
+        "price_at_disclosure": 71.81,
+        "current_price": 68.64,
+        "copycat_return_current": -4.41,
+        "spy_return_current": -7.72,
+        "alpha_current": 3.31,
+        "timing_cost": -1.95
+      },
+      {
+        "id": "900cce8005e09645",
+        "politician": "Alan Armstrong",
+        "party": "",
+        "ticker": "WMB",
+        "tx_date": "2026-08-19",
+        "disclosure_date": "2026-09-18",
+        "days_late": 30,
+        "price_at_trade": 75.13,
+        "price_at_disclosure": 71.81,
+        "current_price": 68.64,
+        "copycat_return_current": -4.41,
+        "spy_return_current": -7.72,
+        "alpha_current": 3.31,
+        "timing_cost": -4.42
       },
       {
         "id": "b13634d3c6080af7",
@@ -447,6 +447,62 @@
     ]
   },
   "individual_trades": [
+    {
+      "id": "2c295405a20a8ab1",
+      "politician": "Alan Armstrong",
+      "party": "",
+      "ticker": "WMB",
+      "asset_description": "Williams Companies, Inc. (The) Common StockOption Type: CallStrike price:$75.00Expires:2026-08-21",
+      "tx_date": "2026-08-20",
+      "disclosure_date": "2026-09-19",
+      "days_late": 30,
+      "amount_low": 15001,
+      "amount_high": 50000,
+      "price_at_trade": 73.24,
+      "price_at_disclosure": 71.81,
+      "price_30d": 71.28,
+      "price_90d": null,
+      "current_price": 68.64,
+      "politician_return": -6.28,
+      "copycat_return_current": -4.41,
+      "copycat_return_30d": -0.74,
+      "copycat_return_90d": null,
+      "spy_return_current": -7.72,
+      "spy_return_30d": -0.14,
+      "spy_return_90d": null,
+      "alpha_current": 3.31,
+      "alpha_30d": -0.6,
+      "alpha_90d": null,
+      "timing_cost": -1.95
+    },
+    {
+      "id": "900cce8005e09645",
+      "politician": "Alan Armstrong",
+      "party": "",
+      "ticker": "WMB",
+      "asset_description": "Williams Companies, Inc. (The) Common StockOption Type: CallStrike price:$75.00Expires:2026-08-21",
+      "tx_date": "2026-08-19",
+      "disclosure_date": "2026-09-18",
+      "days_late": 30,
+      "amount_low": 1001,
+      "amount_high": 15000,
+      "price_at_trade": 75.13,
+      "price_at_disclosure": 71.81,
+      "price_30d": 71.28,
+      "price_90d": null,
+      "current_price": 68.64,
+      "politician_return": -8.64,
+      "copycat_return_current": -4.41,
+      "copycat_return_30d": -0.74,
+      "copycat_return_90d": null,
+      "spy_return_current": -7.72,
+      "spy_return_30d": -0.14,
+      "spy_return_90d": null,
+      "alpha_current": 3.31,
+      "alpha_30d": -0.6,
+      "alpha_90d": null,
+      "timing_cost": -4.42
+    },
     {
       "id": "9f20e3c1e9b48d09",
       "politician": "John Boozman",
