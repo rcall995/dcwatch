@@ -6,21 +6,21 @@
     "chamber": "senate",
     "total_trades": 44,
     "trades_with_returns": 6,
-    "est_return_1y": 50.16,
+    "est_return_1y": 48.15,
     "win_rate": 100.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "STLN",
       "tx_type": "sale_partial",
       "tx_date": "2026-09-22",
-      "est_return": 50.78,
+      "est_return": 48.79,
       "est_position": 8000
     },
     "worst_trade": {
       "ticker": "STLN",
       "tx_type": "sale_partial",
       "tx_date": "2026-09-23",
-      "est_return": 49.12,
+      "est_return": 47.07,
       "est_position": 8000
     }
   },
@@ -31,72 +31,22 @@
     "chamber": "senate",
     "total_trades": 1,
     "trades_with_returns": 1,
-    "est_return_1y": 12.12,
+    "est_return_1y": 11.21,
     "win_rate": 100.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "GS",
       "tx_type": "sale_partial",
       "tx_date": "2026-11-11",
-      "est_return": 12.12,
+      "est_return": 11.21,
       "est_position": 375000
     },
     "worst_trade": {
       "ticker": "GS",
       "tx_type": "sale_partial",
       "tx_date": "2026-11-11",
-      "est_return": 12.12,
+      "est_return": 11.21,
       "est_position": 375000
-    }
-  },
-  {
-    "name": "Alan Armstrong",
-    "party": "",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 21,
-    "trades_with_returns": 1,
-    "est_return_1y": 5.1,
-    "win_rate": 100.0,
-    "unique_tickers": 1,
-    "best_trade": {
-      "ticker": "WMB",
-      "tx_type": "sale_full",
-      "tx_date": "2026-09-08",
-      "est_return": 5.1,
-      "est_position": 375000
-    },
-    "worst_trade": {
-      "ticker": "WMB",
-      "tx_type": "sale_full",
-      "tx_date": "2026-09-08",
-      "est_return": 5.1,
-      "est_position": 375000
-    }
-  },
-  {
-    "name": "Shelley M Capito",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 4,
-    "trades_with_returns": 4,
-    "est_return_1y": 4.92,
-    "win_rate": 75.0,
-    "unique_tickers": 4,
-    "best_trade": {
-      "ticker": "MSFT",
-      "tx_type": "sale_partial",
-      "tx_date": "2026-10-21",
-      "est_return": 17.42,
-      "est_position": 8000
-    },
-    "worst_trade": {
-      "ticker": "META",
-      "tx_type": "sale_partial",
-      "tx_date": "2026-10-21",
-      "est_return": -1.38,
-      "est_position": 8000
     }
   },
   {
@@ -106,22 +56,72 @@
     "chamber": "senate",
     "total_trades": 21,
     "trades_with_returns": 21,
-    "est_return_1y": 4.34,
+    "est_return_1y": 5.02,
     "win_rate": 52.4,
     "unique_tickers": 16,
     "best_trade": {
       "ticker": "MU",
       "tx_type": "sale_partial",
       "tx_date": "2026-09-24",
-      "est_return": 19.78,
+      "est_return": 24.77,
       "est_position": 8000
     },
     "worst_trade": {
       "ticker": "JMBS",
       "tx_type": "purchase",
       "tx_date": "2026-09-09",
-      "est_return": -2.13,
+      "est_return": -1.91,
       "est_position": 8000
+    }
+  },
+  {
+    "name": "Shelley M Capito",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 4,
+    "trades_with_returns": 4,
+    "est_return_1y": 2.83,
+    "win_rate": 50.0,
+    "unique_tickers": 4,
+    "best_trade": {
+      "ticker": "MSFT",
+      "tx_type": "sale_partial",
+      "tx_date": "2026-10-21",
+      "est_return": 14.99,
+      "est_position": 8000
+    },
+    "worst_trade": {
+      "ticker": "META",
+      "tx_type": "sale_partial",
+      "tx_date": "2026-10-21",
+      "est_return": -2.62,
+      "est_position": 8000
+    }
+  },
+  {
+    "name": "Alan Armstrong",
+    "party": "",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 21,
+    "trades_with_returns": 1,
+    "est_return_1y": 2.75,
+    "win_rate": 100.0,
+    "unique_tickers": 1,
+    "best_trade": {
+      "ticker": "WMB",
+      "tx_type": "sale_full",
+      "tx_date": "2026-09-08",
+      "est_return": 2.75,
+      "est_position": 375000
+    },
+    "worst_trade": {
+      "ticker": "WMB",
+      "tx_type": "sale_full",
+      "tx_date": "2026-09-08",
+      "est_return": 2.75,
+      "est_position": 375000
     }
   },
   {
@@ -131,21 +131,21 @@
     "chamber": "senate",
     "total_trades": 5,
     "trades_with_returns": 5,
-    "est_return_1y": 2.04,
+    "est_return_1y": 0.72,
     "win_rate": 40.0,
     "unique_tickers": 5,
     "best_trade": {
-      "ticker": "MSFT",
+      "ticker": "JPM",
       "tx_type": "sale_partial",
-      "tx_date": "2026-10-15",
-      "est_return": 17.71,
-      "est_position": 8000
+      "tx_date": "2026-09-04",
+      "est_return": 15.97,
+      "est_position": 32500
     },
     "worst_trade": {
       "ticker": "V",
       "tx_type": "sale_partial",
       "tx_date": "2026-09-04",
-      "est_return": -11.85,
+      "est_return": -13.06,
       "est_position": 8000
     }
   },
@@ -234,21 +234,21 @@
     "chamber": "senate",
     "total_trades": 3,
     "trades_with_returns": 3,
-    "est_return_1y": -1.85,
+    "est_return_1y": -2.82,
     "win_rate": 33.3,
     "unique_tickers": 2,
     "best_trade": {
       "ticker": "SIRI",
       "tx_type": "sale_partial",
       "tx_date": "2026-11-04",
-      "est_return": 5.67,
+      "est_return": 4.5,
       "est_position": 75000
     },
     "worst_trade": {
       "ticker": "SIRI",
       "tx_type": "sale_full",
       "tx_date": "2026-10-29",
-      "est_return": -9.88,
+      "est_return": -11.25,
       "est_position": 175000
     }
   },
@@ -259,21 +259,21 @@
     "chamber": "senate",
     "total_trades": 2,
     "trades_with_returns": 2,
-    "est_return_1y": -8.25,
+    "est_return_1y": -6.52,
     "win_rate": 0.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "WFC",
       "tx_type": "purchase",
       "tx_date": "2026-12-01",
-      "est_return": -5.57,
+      "est_return": -3.79,
       "est_position": 32500
     },
     "worst_trade": {
       "ticker": "WFC",
       "tx_type": "purchase",
       "tx_date": "2026-09-01",
-      "est_return": -10.93,
+      "est_return": -9.25,
       "est_position": 32500
     }
   },
@@ -284,21 +284,21 @@
     "chamber": "senate",
     "total_trades": 3,
     "trades_with_returns": 3,
-    "est_return_1y": -24.28,
+    "est_return_1y": -22.38,
     "win_rate": 0.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "NVDA",
       "tx_type": "purchase",
       "tx_date": "2026-11-09",
-      "est_return": -22.51,
+      "est_return": -20.56,
       "est_position": 8000
     },
     "worst_trade": {
       "ticker": "NVDA",
       "tx_type": "purchase",
       "tx_date": "2026-11-07",
-      "est_return": -26.18,
+      "est_return": -24.34,
       "est_position": 8000
     }
   }

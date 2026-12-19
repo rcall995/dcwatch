@@ -2,14 +2,6 @@
   {
     "name": "Alan Armstrong",
     "office": "Armstrong, Alan (Senator)",
-    "report_type": "Periodic Transaction Report for 10/23/2026",
-    "date_filed": "10/22/2026",
-    "report_url": "https://efdsearch.senate.gov/search/view/ptr/6aa5ccb2-ff27-491a-9314-778b9ab37964/",
-    "report_id": "6aa5ccb2-ff27-491a-9314-778b9ab37964"
-  },
-  {
-    "name": "Alan Armstrong",
-    "office": "Armstrong, Alan (Senator)",
     "report_type": "Periodic Transaction Report for 11/20/2026",
     "date_filed": "11/20/2026",
     "report_url": "https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/",
@@ -22,6 +14,22 @@
     "date_filed": "12/15/2026",
     "report_url": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
     "report_id": "2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b"
+  },
+  {
+    "name": "Alan Armstrong",
+    "office": "Armstrong, Alan (Senator)",
+    "report_type": "Periodic Transaction Report for 10/23/2026",
+    "date_filed": "10/22/2026",
+    "report_url": "https://efdsearch.senate.gov/search/view/ptr/6aa5ccb2-ff27-491a-9314-778b9ab37964/",
+    "report_id": "6aa5ccb2-ff27-491a-9314-778b9ab37964"
+  },
+  {
+    "name": "Richard Blumenthal",
+    "office": "Blumenthal, Richard (Senator)",
+    "report_type": "Periodic Transaction Report for 09/28/2026",
+    "date_filed": "09/28/2026",
+    "report_url": "https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/",
+    "report_id": "9e2ff733-aeac-4ce8-872c-3d6b7913da88"
   },
   {
     "name": "Richard Blumenthal",
@@ -40,28 +48,20 @@
     "report_id": "9d3510cc-b11b-4777-a8a8-f0a58e886290"
   },
   {
-    "name": "Richard Blumenthal",
-    "office": "Blumenthal, Richard (Senator)",
-    "report_type": "Periodic Transaction Report for 09/28/2026",
-    "date_filed": "09/28/2026",
-    "report_url": "https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/",
-    "report_id": "9e2ff733-aeac-4ce8-872c-3d6b7913da88"
-  },
-  {
-    "name": "John Boozman",
-    "office": "Boozman, John (Senator)",
-    "report_type": "Periodic Transaction Report for 11/17/2026",
-    "date_filed": "11/17/2026",
-    "report_url": "https://efdsearch.senate.gov/search/view/ptr/06b7b716-bdc0-4c47-a4aa-96624e1e702c/",
-    "report_id": "06b7b716-bdc0-4c47-a4aa-96624e1e702c"
-  },
-  {
     "name": "John Boozman",
     "office": "Boozman, John (Senator)",
     "report_type": "Periodic Transaction Report for 10/21/2026",
     "date_filed": "10/21/2026",
     "report_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/",
     "report_id": "94c5f7b9-cdbc-40b4-aeba-de920da58588"
+  },
+  {
+    "name": "John Boozman",
+    "office": "Boozman, John (Senator)",
+    "report_type": "Periodic Transaction Report for 11/17/2026",
+    "date_filed": "11/17/2026",
+    "report_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/",
+    "report_id": "21941188-c04d-4713-8e6f-d954918e93fd"
   },
   {
     "name": "John Boozman",
@@ -76,8 +76,8 @@
     "office": "Boozman, John (Senator)",
     "report_type": "Periodic Transaction Report for 11/17/2026",
     "date_filed": "11/17/2026",
-    "report_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/",
-    "report_id": "21941188-c04d-4713-8e6f-d954918e93fd"
+    "report_url": "https://efdsearch.senate.gov/search/view/ptr/06b7b716-bdc0-4c47-a4aa-96624e1e702c/",
+    "report_id": "06b7b716-bdc0-4c47-a4aa-96624e1e702c"
   },
   {
     "name": "Shelley M Capito",
@@ -122,26 +122,18 @@
   {
     "name": "A. Mitchell McConnell, Jr.",
     "office": "McConnell, A. Mitchell Jr. (Senator)",
-    "report_type": "Periodic Transaction Report for 09/21/2026",
-    "date_filed": "09/21/2026",
-    "report_url": "https://efdsearch.senate.gov/search/view/ptr/028aef33-dc0d-44a1-992f-aa35ee42685b/",
-    "report_id": "028aef33-dc0d-44a1-992f-aa35ee42685b"
-  },
-  {
-    "name": "A. Mitchell McConnell, Jr.",
-    "office": "McConnell, A. Mitchell Jr. (Senator)",
     "report_type": "Periodic Transaction Report for 12/15/2026",
     "date_filed": "12/15/2026",
     "report_url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
     "report_id": "8025fb1f-7af2-4781-8bfc-4e6baa319996"
   },
   {
-    "name": "David H McCormick",
-    "office": "McCormick, David H. (Senator)",
-    "report_type": "Periodic Transaction Report for 12/03/2026",
-    "date_filed": "12/02/2026",
-    "report_url": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
-    "report_id": "2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1"
+    "name": "A. Mitchell McConnell, Jr.",
+    "office": "McConnell, A. Mitchell Jr. (Senator)",
+    "report_type": "Periodic Transaction Report for 09/21/2026",
+    "date_filed": "09/21/2026",
+    "report_url": "https://efdsearch.senate.gov/search/view/ptr/028aef33-dc0d-44a1-992f-aa35ee42685b/",
+    "report_id": "028aef33-dc0d-44a1-992f-aa35ee42685b"
   },
   {
     "name": "David H McCormick",
@@ -150,6 +142,14 @@
     "date_filed": "10/29/2026",
     "report_url": "https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/",
     "report_id": "3ab689df-21ae-44c5-85ac-1f5e4bc8464d"
+  },
+  {
+    "name": "David H McCormick",
+    "office": "McCormick, David H. (Senator)",
+    "report_type": "Periodic Transaction Report for 12/03/2026",
+    "date_filed": "12/02/2026",
+    "report_url": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+    "report_id": "2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1"
   },
   {
     "name": "Rand Paul",
@@ -186,17 +186,17 @@
   {
     "name": "Sheldon Whitehouse",
     "office": "Whitehouse, Sheldon (Senator)",
-    "report_type": "Periodic Transaction Report for 11/02/2026",
-    "date_filed": "11/02/2026",
-    "report_url": "https://efdsearch.senate.gov/search/view/ptr/02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c/",
-    "report_id": "02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c"
-  },
-  {
-    "name": "Sheldon Whitehouse",
-    "office": "Whitehouse, Sheldon (Senator)",
     "report_type": "Periodic Transaction Report for 10/01/2026",
     "date_filed": "10/01/2026",
     "report_url": "https://efdsearch.senate.gov/search/view/ptr/6bf3b6f7-9e1b-499a-bd5a-990292ce2e72/",
     "report_id": "6bf3b6f7-9e1b-499a-bd5a-990292ce2e72"
+  },
+  {
+    "name": "Sheldon Whitehouse",
+    "office": "Whitehouse, Sheldon (Senator)",
+    "report_type": "Periodic Transaction Report for 11/02/2026",
+    "date_filed": "11/02/2026",
+    "report_url": "https://efdsearch.senate.gov/search/view/ptr/02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c/",
+    "report_id": "02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c"
   }
 ]
