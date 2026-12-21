@@ -1033,28 +1033,5 @@
     "price_at_trade": 378.75,
     "current_price": 428.21,
     "est_return": -13.06
-  },
-  {
-    "id": "b13634d3c6080af7",
-    "politician": "A. Mitchell McConnell, Jr.",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "WFC",
-    "asset_description": "Wells Fargo & Company Common Stock",
-    "asset_type": "stock",
-    "tx_type": "purchase",
-    "tx_date": "2026-09-01",
-    "disclosure_date": "",
-    "amount_low": 15001,
-    "amount_high": 50000,
-    "owner": "Spouse",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/028aef33-dc0d-44a1-992f-aa35ee42685b/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 32500,
-    "price_at_trade": 86.39,
-    "current_price": 78.4,
-    "est_return": -9.25
   }
 ]

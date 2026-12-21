@@ -257,9 +257,9 @@
     "party": "R",
     "state": "",
     "chamber": "senate",
-    "total_trades": 2,
-    "trades_with_returns": 2,
-    "est_return_1y": -6.52,
+    "total_trades": 1,
+    "trades_with_returns": 1,
+    "est_return_1y": -3.79,
     "win_rate": 0.0,
     "unique_tickers": 1,
     "best_trade": {
@@ -272,8 +272,8 @@
     "worst_trade": {
       "ticker": "WFC",
       "tx_type": "purchase",
-      "tx_date": "2026-09-01",
-      "est_return": -9.25,
+      "tx_date": "2026-12-01",
+      "est_return": -3.79,
       "est_position": 32500
     }
   },
