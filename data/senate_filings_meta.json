@@ -26,14 +26,6 @@
   {
     "name": "Richard Blumenthal",
     "office": "Blumenthal, Richard (Senator)",
-    "report_type": "Periodic Transaction Report for 10/26/2026",
-    "date_filed": "10/26/2026",
-    "report_url": "https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/",
-    "report_id": "e67780bf-56e4-46f0-a81e-574a701dd539"
-  },
-  {
-    "name": "Richard Blumenthal",
-    "office": "Blumenthal, Richard (Senator)",
     "report_type": "Periodic Transaction Report for 09/28/2026",
     "date_filed": "09/28/2026",
     "report_url": "https://efdsearch.senate.gov/search/view/ptr/9e2ff733-aeac-4ce8-872c-3d6b7913da88/",
@@ -42,26 +34,18 @@
   {
     "name": "Richard Blumenthal",
     "office": "Blumenthal, Richard (Senator)",
+    "report_type": "Periodic Transaction Report for 10/26/2026",
+    "date_filed": "10/26/2026",
+    "report_url": "https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/",
+    "report_id": "e67780bf-56e4-46f0-a81e-574a701dd539"
+  },
+  {
+    "name": "Richard Blumenthal",
+    "office": "Blumenthal, Richard (Senator)",
     "report_type": "Periodic Transaction Report for 11/24/2026",
     "date_filed": "11/24/2026",
     "report_url": "https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/",
     "report_id": "9d3510cc-b11b-4777-a8a8-f0a58e886290"
-  },
-  {
-    "name": "John Boozman",
-    "office": "Boozman, John (Senator)",
-    "report_type": "Periodic Transaction Report for 11/17/2026",
-    "date_filed": "11/17/2026",
-    "report_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/",
-    "report_id": "21941188-c04d-4713-8e6f-d954918e93fd"
-  },
-  {
-    "name": "John Boozman",
-    "office": "Boozman, John (Senator)",
-    "report_type": "Periodic Transaction Report for 10/21/2026",
-    "date_filed": "10/21/2026",
-    "report_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
-    "report_id": "7dfdae57-9401-4bf1-9059-85d1e5ee4a84"
   },
   {
     "name": "John Boozman",
@@ -78,6 +62,22 @@
     "date_filed": "10/21/2026",
     "report_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/",
     "report_id": "94c5f7b9-cdbc-40b4-aeba-de920da58588"
+  },
+  {
+    "name": "John Boozman",
+    "office": "Boozman, John (Senator)",
+    "report_type": "Periodic Transaction Report for 11/17/2026",
+    "date_filed": "11/17/2026",
+    "report_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/",
+    "report_id": "21941188-c04d-4713-8e6f-d954918e93fd"
+  },
+  {
+    "name": "John Boozman",
+    "office": "Boozman, John (Senator)",
+    "report_type": "Periodic Transaction Report for 10/21/2026",
+    "date_filed": "10/21/2026",
+    "report_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/",
+    "report_id": "7dfdae57-9401-4bf1-9059-85d1e5ee4a84"
   },
   {
     "name": "Shelley M Capito",
@@ -130,18 +130,18 @@
   {
     "name": "David H McCormick",
     "office": "McCormick, David H. (Senator)",
-    "report_type": "Periodic Transaction Report for 12/03/2026",
-    "date_filed": "12/02/2026",
-    "report_url": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
-    "report_id": "2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1"
-  },
-  {
-    "name": "David H McCormick",
-    "office": "McCormick, David H. (Senator)",
     "report_type": "Periodic Transaction Report for 10/29/2026",
     "date_filed": "10/29/2026",
     "report_url": "https://efdsearch.senate.gov/search/view/ptr/3ab689df-21ae-44c5-85ac-1f5e4bc8464d/",
     "report_id": "3ab689df-21ae-44c5-85ac-1f5e4bc8464d"
+  },
+  {
+    "name": "David H McCormick",
+    "office": "McCormick, David H. (Senator)",
+    "report_type": "Periodic Transaction Report for 12/03/2026",
+    "date_filed": "12/02/2026",
+    "report_url": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+    "report_id": "2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1"
   },
   {
     "name": "Rand Paul",

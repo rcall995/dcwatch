@@ -6,21 +6,21 @@
     "chamber": "senate",
     "total_trades": 44,
     "trades_with_returns": 6,
-    "est_return_1y": 48.15,
+    "est_return_1y": 44.85,
     "win_rate": 100.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "STLN",
       "tx_type": "sale_partial",
       "tx_date": "2026-09-22",
-      "est_return": 48.79,
+      "est_return": 45.53,
       "est_position": 8000
     },
     "worst_trade": {
       "ticker": "STLN",
       "tx_type": "sale_partial",
       "tx_date": "2026-09-23",
-      "est_return": 47.07,
+      "est_return": 43.7,
       "est_position": 8000
     }
   },
@@ -31,21 +31,21 @@
     "chamber": "senate",
     "total_trades": 1,
     "trades_with_returns": 1,
-    "est_return_1y": 11.21,
+    "est_return_1y": 11.45,
     "win_rate": 100.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "GS",
       "tx_type": "sale_partial",
       "tx_date": "2026-11-11",
-      "est_return": 11.21,
+      "est_return": 11.45,
       "est_position": 375000
     },
     "worst_trade": {
       "ticker": "GS",
       "tx_type": "sale_partial",
       "tx_date": "2026-11-11",
-      "est_return": 11.21,
+      "est_return": 11.45,
       "est_position": 375000
     }
   },
@@ -56,21 +56,21 @@
     "chamber": "senate",
     "total_trades": 21,
     "trades_with_returns": 21,
-    "est_return_1y": 5.02,
+    "est_return_1y": 4.79,
     "win_rate": 52.4,
     "unique_tickers": 16,
     "best_trade": {
       "ticker": "MU",
       "tx_type": "sale_partial",
       "tx_date": "2026-09-24",
-      "est_return": 24.77,
+      "est_return": 25.36,
       "est_position": 8000
     },
     "worst_trade": {
       "ticker": "JMBS",
       "tx_type": "purchase",
       "tx_date": "2026-09-09",
-      "est_return": -1.91,
+      "est_return": -2.31,
       "est_position": 8000
     }
   },
@@ -81,21 +81,21 @@
     "chamber": "senate",
     "total_trades": 4,
     "trades_with_returns": 4,
-    "est_return_1y": 2.83,
-    "win_rate": 50.0,
+    "est_return_1y": 1.41,
+    "win_rate": 25.0,
     "unique_tickers": 4,
     "best_trade": {
       "ticker": "MSFT",
       "tx_type": "sale_partial",
       "tx_date": "2026-10-21",
-      "est_return": 14.99,
+      "est_return": 13.75,
       "est_position": 8000
     },
     "worst_trade": {
       "ticker": "META",
       "tx_type": "sale_partial",
       "tx_date": "2026-10-21",
-      "est_return": -2.62,
+      "est_return": -4.07,
       "est_position": 8000
     }
   },
@@ -106,21 +106,21 @@
     "chamber": "senate",
     "total_trades": 21,
     "trades_with_returns": 1,
-    "est_return_1y": 2.75,
+    "est_return_1y": 0.63,
     "win_rate": 100.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "WMB",
       "tx_type": "sale_full",
       "tx_date": "2026-09-08",
-      "est_return": 2.75,
+      "est_return": 0.63,
       "est_position": 375000
     },
     "worst_trade": {
       "ticker": "WMB",
       "tx_type": "sale_full",
       "tx_date": "2026-09-08",
-      "est_return": 2.75,
+      "est_return": 0.63,
       "est_position": 375000
     }
   },
@@ -131,21 +131,21 @@
     "chamber": "senate",
     "total_trades": 5,
     "trades_with_returns": 5,
-    "est_return_1y": 0.72,
+    "est_return_1y": 0.34,
     "win_rate": 40.0,
     "unique_tickers": 5,
     "best_trade": {
       "ticker": "JPM",
       "tx_type": "sale_partial",
       "tx_date": "2026-09-04",
-      "est_return": 15.97,
+      "est_return": 15.5,
       "est_position": 32500
     },
     "worst_trade": {
       "ticker": "V",
       "tx_type": "sale_partial",
       "tx_date": "2026-09-04",
-      "est_return": -13.06,
+      "est_return": -14.24,
       "est_position": 8000
     }
   },
@@ -228,53 +228,53 @@
     "worst_trade": null
   },
   {
-    "name": "John W Hickenlooper",
-    "party": "D",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 3,
-    "trades_with_returns": 3,
-    "est_return_1y": -2.82,
-    "win_rate": 33.3,
-    "unique_tickers": 2,
-    "best_trade": {
-      "ticker": "SIRI",
-      "tx_type": "sale_partial",
-      "tx_date": "2026-11-04",
-      "est_return": 4.5,
-      "est_position": 75000
-    },
-    "worst_trade": {
-      "ticker": "SIRI",
-      "tx_type": "sale_full",
-      "tx_date": "2026-10-29",
-      "est_return": -11.25,
-      "est_position": 175000
-    }
-  },
-  {
     "name": "A. Mitchell McConnell, Jr.",
     "party": "R",
     "state": "",
     "chamber": "senate",
     "total_trades": 1,
     "trades_with_returns": 1,
-    "est_return_1y": -3.79,
+    "est_return_1y": -3.98,
     "win_rate": 0.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "WFC",
       "tx_type": "purchase",
       "tx_date": "2026-12-01",
-      "est_return": -3.79,
+      "est_return": -3.98,
       "est_position": 32500
     },
     "worst_trade": {
       "ticker": "WFC",
       "tx_type": "purchase",
       "tx_date": "2026-12-01",
-      "est_return": -3.79,
+      "est_return": -3.98,
       "est_position": 32500
+    }
+  },
+  {
+    "name": "John W Hickenlooper",
+    "party": "D",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 3,
+    "trades_with_returns": 3,
+    "est_return_1y": -4.75,
+    "win_rate": 33.3,
+    "unique_tickers": 2,
+    "best_trade": {
+      "ticker": "SIRI",
+      "tx_type": "sale_partial",
+      "tx_date": "2026-11-04",
+      "est_return": 2.35,
+      "est_position": 75000
+    },
+    "worst_trade": {
+      "ticker": "SIRI",
+      "tx_type": "sale_full",
+      "tx_date": "2026-10-29",
+      "est_return": -13.75,
+      "est_position": 175000
     }
   },
   {
@@ -284,21 +284,21 @@
     "chamber": "senate",
     "total_trades": 3,
     "trades_with_returns": 3,
-    "est_return_1y": -22.38,
+    "est_return_1y": -22.26,
     "win_rate": 0.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "NVDA",
       "tx_type": "purchase",
       "tx_date": "2026-11-09",
-      "est_return": -20.56,
+      "est_return": -20.44,
       "est_position": 8000
     },
     "worst_trade": {
       "ticker": "NVDA",
       "tx_type": "purchase",
       "tx_date": "2026-11-07",
-      "est_return": -24.34,
+      "est_return": -24.22,
       "est_position": 8000
     }
   }
