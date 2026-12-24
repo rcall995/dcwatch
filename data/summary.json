@@ -4,73 +4,23 @@
     "party": "D",
     "state": "",
     "chamber": "senate",
-    "total_trades": 44,
-    "trades_with_returns": 6,
-    "est_return_1y": 47.58,
+    "total_trades": 30,
+    "trades_with_returns": 5,
+    "est_return_1y": 47.18,
     "win_rate": 100.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "STLN",
       "tx_type": "sale_partial",
       "tx_date": "2026-09-22",
-      "est_return": 48.23,
+      "est_return": 47.8,
       "est_position": 8000
     },
     "worst_trade": {
       "ticker": "STLN",
       "tx_type": "sale_partial",
       "tx_date": "2026-09-23",
-      "est_return": 46.48,
-      "est_position": 8000
-    }
-  },
-  {
-    "name": "Rafael E Cruz",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 1,
-    "trades_with_returns": 1,
-    "est_return_1y": 12.44,
-    "win_rate": 100.0,
-    "unique_tickers": 1,
-    "best_trade": {
-      "ticker": "GS",
-      "tx_type": "sale_partial",
-      "tx_date": "2026-11-11",
-      "est_return": 12.44,
-      "est_position": 375000
-    },
-    "worst_trade": {
-      "ticker": "GS",
-      "tx_type": "sale_partial",
-      "tx_date": "2026-11-11",
-      "est_return": 12.44,
-      "est_position": 375000
-    }
-  },
-  {
-    "name": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 55,
-    "trades_with_returns": 54,
-    "est_return_1y": 2.14,
-    "win_rate": 53.7,
-    "unique_tickers": 40,
-    "best_trade": {
-      "ticker": "GNRC",
-      "tx_type": "purchase",
-      "tx_date": "2026-11-05",
-      "est_return": 28.55,
-      "est_position": 8000
-    },
-    "worst_trade": {
-      "ticker": "BABA",
-      "tx_type": "purchase",
-      "tx_date": "2026-11-05",
-      "est_return": -21.67,
+      "est_return": 46.04,
       "est_position": 8000
     }
   },
@@ -81,200 +31,22 @@
     "chamber": "senate",
     "total_trades": 21,
     "trades_with_returns": 1,
-    "est_return_1y": 0.78,
+    "est_return_1y": 0.43,
     "win_rate": 100.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "WMB",
       "tx_type": "sale_full",
       "tx_date": "2026-09-08",
-      "est_return": 0.78,
+      "est_return": 0.43,
       "est_position": 375000
     },
     "worst_trade": {
       "ticker": "WMB",
       "tx_type": "sale_full",
       "tx_date": "2026-09-08",
-      "est_return": 0.78,
+      "est_return": 0.43,
       "est_position": 375000
-    }
-  },
-  {
-    "name": "Shelley M Capito",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 4,
-    "trades_with_returns": 4,
-    "est_return_1y": 0.76,
-    "win_rate": 25.0,
-    "unique_tickers": 4,
-    "best_trade": {
-      "ticker": "MSFT",
-      "tx_type": "sale_partial",
-      "tx_date": "2026-10-21",
-      "est_return": 13.72,
-      "est_position": 8000
-    },
-    "worst_trade": {
-      "ticker": "META",
-      "tx_type": "sale_partial",
-      "tx_date": "2026-10-21",
-      "est_return": -5.44,
-      "est_position": 8000
-    }
-  },
-  {
-    "name": "Sheldon Whitehouse",
-    "party": "D",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 5,
-    "trades_with_returns": 5,
-    "est_return_1y": 0.73,
-    "win_rate": 40.0,
-    "unique_tickers": 5,
-    "best_trade": {
-      "ticker": "JPM",
-      "tx_type": "sale_partial",
-      "tx_date": "2026-09-04",
-      "est_return": 15.07,
-      "est_position": 32500
-    },
-    "worst_trade": {
-      "ticker": "V",
-      "tx_type": "sale_partial",
-      "tx_date": "2026-09-04",
-      "est_return": -15.83,
-      "est_position": 8000
-    }
-  },
-  {
-    "name": "John Fetterman",
-    "party": "D",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 2,
-    "trades_with_returns": 0,
-    "est_return_1y": 0.0,
-    "win_rate": 0.0,
-    "unique_tickers": 0,
-    "best_trade": null,
-    "worst_trade": null
-  },
-  {
-    "name": "James Conley Justice, II",
-    "party": "",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 1,
-    "trades_with_returns": 0,
-    "est_return_1y": 0.0,
-    "win_rate": 0.0,
-    "unique_tickers": 0,
-    "best_trade": null,
-    "worst_trade": null
-  },
-  {
-    "name": "David H McCormick",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 22,
-    "trades_with_returns": 0,
-    "est_return_1y": 0.0,
-    "win_rate": 0.0,
-    "unique_tickers": 0,
-    "best_trade": null,
-    "worst_trade": null
-  },
-  {
-    "name": "Rick Scott",
-    "party": "",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 6,
-    "trades_with_returns": 0,
-    "est_return_1y": 0.0,
-    "win_rate": 0.0,
-    "unique_tickers": 0,
-    "best_trade": null,
-    "worst_trade": null
-  },
-  {
-    "name": "Timothy P Sheehy",
-    "party": "",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 2,
-    "trades_with_returns": 0,
-    "est_return_1y": 0.0,
-    "win_rate": 0.0,
-    "unique_tickers": 0,
-    "best_trade": null,
-    "worst_trade": null
-  },
-  {
-    "name": "Thomas H Tuberville",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 3,
-    "trades_with_returns": 0,
-    "est_return_1y": 0.0,
-    "win_rate": 0.0,
-    "unique_tickers": 0,
-    "best_trade": null,
-    "worst_trade": null
-  },
-  {
-    "name": "A. Mitchell McConnell, Jr.",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 1,
-    "trades_with_returns": 1,
-    "est_return_1y": -3.91,
-    "win_rate": 0.0,
-    "unique_tickers": 1,
-    "best_trade": {
-      "ticker": "WFC",
-      "tx_type": "purchase",
-      "tx_date": "2026-12-01",
-      "est_return": -3.91,
-      "est_position": 32500
-    },
-    "worst_trade": {
-      "ticker": "WFC",
-      "tx_type": "purchase",
-      "tx_date": "2026-12-01",
-      "est_return": -3.91,
-      "est_position": 32500
-    }
-  },
-  {
-    "name": "John W Hickenlooper",
-    "party": "D",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 3,
-    "trades_with_returns": 3,
-    "est_return_1y": -5.65,
-    "win_rate": 33.3,
-    "unique_tickers": 2,
-    "best_trade": {
-      "ticker": "SIRI",
-      "tx_type": "sale_partial",
-      "tx_date": "2026-11-04",
-      "est_return": 1.12,
-      "est_position": 75000
-    },
-    "worst_trade": {
-      "ticker": "SIRI",
-      "tx_type": "sale_full",
-      "tx_date": "2026-10-29",
-      "est_return": -15.19,
-      "est_position": 175000
     }
   }
 ]
