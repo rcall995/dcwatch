@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "ticker": "NVDA",
+    "company_name": "NVIDIA Corporation - Common Stock",
+    "score": 12.6,
+    "num_politicians": 2,
+    "bipartisan": false,
+    "avg_win_rate": 25.9,
+    "latest_trade_date": "2026-11-19",
+    "price_at_latest": 155.51,
+    "current_price": 141.83,
+    "politicians": [
+      {
+        "name": "John Boozman",
+        "party": "R",
+        "tx_date": "2026-11-19",
+        "win_rate": 51.9
+      },
+      {
+        "name": "Rand Paul",
+        "party": "",
+        "tx_date": "2026-11-05",
+        "win_rate": 0.0
+      }
+    ]
+  }
+]

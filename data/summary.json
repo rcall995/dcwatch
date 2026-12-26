@@ -1,1 +1,305 @@
-[]
+[
+  {
+    "name": "Richard Blumenthal",
+    "party": "D",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 44,
+    "trades_with_returns": 6,
+    "est_return_1y": 47.72,
+    "win_rate": 100.0,
+    "unique_tickers": 1,
+    "best_trade": {
+      "ticker": "STLN",
+      "tx_type": "sale_partial",
+      "tx_date": "2026-09-22",
+      "est_return": 48.37,
+      "est_position": 8000
+    },
+    "worst_trade": {
+      "ticker": "STLN",
+      "tx_type": "sale_partial",
+      "tx_date": "2026-09-23",
+      "est_return": 46.63,
+      "est_position": 8000
+    }
+  },
+  {
+    "name": "Rafael E Cruz",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 1,
+    "trades_with_returns": 1,
+    "est_return_1y": 11.61,
+    "win_rate": 100.0,
+    "unique_tickers": 1,
+    "best_trade": {
+      "ticker": "GS",
+      "tx_type": "sale_partial",
+      "tx_date": "2026-11-11",
+      "est_return": 11.61,
+      "est_position": 375000
+    },
+    "worst_trade": {
+      "ticker": "GS",
+      "tx_type": "sale_partial",
+      "tx_date": "2026-11-11",
+      "est_return": 11.61,
+      "est_position": 375000
+    }
+  },
+  {
+    "name": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 55,
+    "trades_with_returns": 54,
+    "est_return_1y": 2.15,
+    "win_rate": 51.9,
+    "unique_tickers": 40,
+    "best_trade": {
+      "ticker": "GNRC",
+      "tx_type": "purchase",
+      "tx_date": "2026-11-05",
+      "est_return": 39.01,
+      "est_position": 8000
+    },
+    "worst_trade": {
+      "ticker": "BABA",
+      "tx_type": "purchase",
+      "tx_date": "2026-11-05",
+      "est_return": -21.08,
+      "est_position": 8000
+    }
+  },
+  {
+    "name": "John Fetterman",
+    "party": "D",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 2,
+    "trades_with_returns": 0,
+    "est_return_1y": 0.0,
+    "win_rate": 0.0,
+    "unique_tickers": 0,
+    "best_trade": null,
+    "worst_trade": null
+  },
+  {
+    "name": "James Conley Justice, II",
+    "party": "",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 1,
+    "trades_with_returns": 0,
+    "est_return_1y": 0.0,
+    "win_rate": 0.0,
+    "unique_tickers": 0,
+    "best_trade": null,
+    "worst_trade": null
+  },
+  {
+    "name": "David H McCormick",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 22,
+    "trades_with_returns": 0,
+    "est_return_1y": 0.0,
+    "win_rate": 0.0,
+    "unique_tickers": 0,
+    "best_trade": null,
+    "worst_trade": null
+  },
+  {
+    "name": "Rick Scott",
+    "party": "",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 6,
+    "trades_with_returns": 0,
+    "est_return_1y": 0.0,
+    "win_rate": 0.0,
+    "unique_tickers": 0,
+    "best_trade": null,
+    "worst_trade": null
+  },
+  {
+    "name": "Timothy P Sheehy",
+    "party": "",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 2,
+    "trades_with_returns": 0,
+    "est_return_1y": 0.0,
+    "win_rate": 0.0,
+    "unique_tickers": 0,
+    "best_trade": null,
+    "worst_trade": null
+  },
+  {
+    "name": "Thomas H Tuberville",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 3,
+    "trades_with_returns": 0,
+    "est_return_1y": 0.0,
+    "win_rate": 0.0,
+    "unique_tickers": 0,
+    "best_trade": null,
+    "worst_trade": null
+  },
+  {
+    "name": "Shelley M Capito",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 4,
+    "trades_with_returns": 4,
+    "est_return_1y": -0.59,
+    "win_rate": 25.0,
+    "unique_tickers": 4,
+    "best_trade": {
+      "ticker": "MSFT",
+      "tx_type": "sale_partial",
+      "tx_date": "2026-10-21",
+      "est_return": 12.27,
+      "est_position": 8000
+    },
+    "worst_trade": {
+      "ticker": "ZTS",
+      "tx_type": "sale_full",
+      "tx_date": "2026-10-21",
+      "est_return": -6.66,
+      "est_position": 8000
+    }
+  },
+  {
+    "name": "Sheldon Whitehouse",
+    "party": "D",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 5,
+    "trades_with_returns": 5,
+    "est_return_1y": -0.84,
+    "win_rate": 40.0,
+    "unique_tickers": 5,
+    "best_trade": {
+      "ticker": "JPM",
+      "tx_type": "sale_partial",
+      "tx_date": "2026-09-04",
+      "est_return": 13.96,
+      "est_position": 32500
+    },
+    "worst_trade": {
+      "ticker": "V",
+      "tx_type": "sale_partial",
+      "tx_date": "2026-09-04",
+      "est_return": -18.13,
+      "est_position": 8000
+    }
+  },
+  {
+    "name": "Alan Armstrong",
+    "party": "",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 21,
+    "trades_with_returns": 1,
+    "est_return_1y": -0.89,
+    "win_rate": 0.0,
+    "unique_tickers": 1,
+    "best_trade": {
+      "ticker": "WMB",
+      "tx_type": "sale_full",
+      "tx_date": "2026-09-08",
+      "est_return": -0.89,
+      "est_position": 375000
+    },
+    "worst_trade": {
+      "ticker": "WMB",
+      "tx_type": "sale_full",
+      "tx_date": "2026-09-08",
+      "est_return": -0.89,
+      "est_position": 375000
+    }
+  },
+  {
+    "name": "A. Mitchell McConnell, Jr.",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 1,
+    "trades_with_returns": 1,
+    "est_return_1y": -2.02,
+    "win_rate": 0.0,
+    "unique_tickers": 1,
+    "best_trade": {
+      "ticker": "WFC",
+      "tx_type": "purchase",
+      "tx_date": "2026-12-01",
+      "est_return": -2.02,
+      "est_position": 32500
+    },
+    "worst_trade": {
+      "ticker": "WFC",
+      "tx_type": "purchase",
+      "tx_date": "2026-12-01",
+      "est_return": -2.02,
+      "est_position": 32500
+    }
+  },
+  {
+    "name": "John W Hickenlooper",
+    "party": "D",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 3,
+    "trades_with_returns": 3,
+    "est_return_1y": -8.08,
+    "win_rate": 0.0,
+    "unique_tickers": 2,
+    "best_trade": {
+      "ticker": "SIRI",
+      "tx_type": "sale_partial",
+      "tx_date": "2026-11-04",
+      "est_return": -1.6,
+      "est_position": 75000
+    },
+    "worst_trade": {
+      "ticker": "SIRI",
+      "tx_type": "sale_full",
+      "tx_date": "2026-10-29",
+      "est_return": -18.35,
+      "est_position": 175000
+    }
+  },
+  {
+    "name": "Rand Paul",
+    "party": "",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 3,
+    "trades_with_returns": 3,
+    "est_return_1y": -22.04,
+    "win_rate": 0.0,
+    "unique_tickers": 1,
+    "best_trade": {
+      "ticker": "NVDA",
+      "tx_type": "purchase",
+      "tx_date": "2026-11-09",
+      "est_return": -20.22,
+      "est_position": 8000
+    },
+    "worst_trade": {
+      "ticker": "NVDA",
+      "tx_type": "purchase",
+      "tx_date": "2026-11-07",
+      "est_return": -24.01,
+      "est_position": 8000
+    }
+  }
+]
