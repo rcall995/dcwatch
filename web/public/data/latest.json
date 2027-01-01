@@ -19,8 +19,8 @@
     "days_late": 0,
     "est_position": 32500,
     "price_at_trade": 81.49,
-    "current_price": 78.48,
-    "est_return": -3.69
+    "current_price": 78.06,
+    "est_return": -4.21
   },
   {
     "id": "4915480b5f5e7a99",
@@ -42,8 +42,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 85.35,
-    "current_price": 85.84,
-    "est_return": 0.57
+    "current_price": 85.07,
+    "est_return": -0.33
   },
   {
     "id": "f9048e2f68ed08a5",
@@ -65,8 +65,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 82.35,
-    "current_price": 78.48,
-    "est_return": 4.7
+    "current_price": 78.06,
+    "est_return": 5.21
   },
   {
     "id": "391557c35279d39f",
@@ -88,8 +88,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 325.92,
-    "current_price": 331.14,
-    "est_return": -1.6
+    "current_price": 324.49,
+    "est_return": 0.44
   },
   {
     "id": "1eb7e3a939034fd8",
@@ -111,8 +111,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 42.5,
-    "current_price": 44.03,
-    "est_return": -3.6
+    "current_price": 44.02,
+    "est_return": -3.58
   },
   {
     "id": "b40ab887b91d7010",
@@ -134,8 +134,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 155.51,
-    "current_price": 136.67,
-    "est_return": -12.11
+    "current_price": 134.85,
+    "est_return": -13.29
   },
   {
     "id": "283d15886a090d19",
@@ -157,8 +157,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 520.66,
-    "current_price": 573.65,
-    "est_return": -10.18
+    "current_price": 565.59,
+    "est_return": -8.63
   },
   {
     "id": "ffdcc384ba419274",
@@ -180,8 +180,8 @@
     "days_late": 0,
     "est_position": 375000,
     "price_at_trade": 926.81,
-    "current_price": 803.22,
-    "est_return": 13.33
+    "current_price": 797.02,
+    "est_return": 14.0
   },
   {
     "id": "10ccc833bd918cb8",
@@ -203,8 +203,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 47.82,
-    "current_price": 47.69,
-    "est_return": -0.27
+    "current_price": 47.34,
+    "est_return": -1.0
   },
   {
     "id": "300d2c5c7601e157",
@@ -226,8 +226,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 98.8,
-    "current_price": 85.94,
-    "est_return": -13.02
+    "current_price": 85.87,
+    "est_return": -13.09
   },
   {
     "id": "0feb248daa5623a7",
@@ -249,8 +249,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 44.39,
-    "current_price": 43.83,
-    "est_return": -1.26
+    "current_price": 43.26,
+    "est_return": -2.55
   },
   {
     "id": "22e3ada0fa3d4d98",
@@ -272,8 +272,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 43.61,
-    "current_price": 42.81,
-    "est_return": -1.83
+    "current_price": 42.35,
+    "est_return": -2.89
   },
   {
     "id": "adbc8bdc2c33e0ff",
@@ -295,8 +295,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 46.83,
-    "current_price": 42.93,
-    "est_return": -8.33
+    "current_price": 42.94,
+    "est_return": -8.31
   },
   {
     "id": "fee4239790035d24",
@@ -318,31 +318,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 44.86,
-    "current_price": 44.75,
-    "est_return": -0.25
-  },
-  {
-    "id": "932cc952398b2c0c",
-    "politician": "John Boozman",
-    "party": "R",
-    "state": "",
-    "chamber": "senate",
-    "ticker": "TPYP",
-    "asset_description": "Tortoise North American Pipeline Fund",
-    "asset_type": "stock",
-    "tx_type": "purchase",
-    "tx_date": "2026-11-10",
-    "disclosure_date": "",
-    "amount_low": 1001,
-    "amount_high": 15000,
-    "owner": "Joint",
-    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/",
-    "is_amended": false,
-    "days_late": 0,
-    "est_position": 8000,
-    "price_at_trade": 41.22,
-    "current_price": 43.85,
-    "est_return": 6.38
+    "current_price": 44.51,
+    "est_return": -0.78
   },
   {
     "id": "4ea1a8987dc2826d",
@@ -364,8 +341,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 69.89,
-    "current_price": 65.62,
-    "est_return": 6.11
+    "current_price": 65.31,
+    "est_return": 6.55
   },
   {
     "id": "69fa6dadbb5c162b",
@@ -387,8 +364,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 88.59,
-    "current_price": 85.84,
-    "est_return": 3.1
+    "current_price": 85.07,
+    "est_return": 3.97
   },
   {
     "id": "9b70a9dd9f721e1d",
@@ -410,8 +387,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 756.05,
-    "current_price": 732.42,
-    "est_return": 3.13
+    "current_price": 725.85,
+    "est_return": 3.99
   },
   {
     "id": "31c80eae23163489",
@@ -433,8 +410,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 31.56,
-    "current_price": 27.99,
-    "est_return": 11.31
+    "current_price": 27.82,
+    "est_return": 11.85
   },
   {
     "id": "6a801a0748d4491c",
@@ -456,8 +433,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 545.18,
-    "current_price": 462.17,
-    "est_return": 15.23
+    "current_price": 457.31,
+    "est_return": 16.12
   },
   {
     "id": "bea9485d41fbd407",
@@ -479,8 +456,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 673.82,
-    "current_price": 646.84,
-    "est_return": 4.0
+    "current_price": 641.62,
+    "est_return": 4.78
   },
   {
     "id": "82b0e9b1b6ba5b5e",
@@ -502,8 +479,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 104.96,
-    "current_price": 99.51,
-    "est_return": 5.19
+    "current_price": 99.09,
+    "est_return": 5.59
   },
   {
     "id": "88763ec7842efbfc",
@@ -525,8 +502,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 282.51,
-    "current_price": 262.45,
-    "est_return": 7.1
+    "current_price": 259.94,
+    "est_return": 7.99
   },
   {
     "id": "2c667404c556d31f",
@@ -548,8 +525,31 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 350.69,
-    "current_price": 339.98,
-    "est_return": 3.05
+    "current_price": 337.33,
+    "est_return": 3.81
+  },
+  {
+    "id": "932cc952398b2c0c",
+    "politician": "John Boozman",
+    "party": "R",
+    "state": "",
+    "chamber": "senate",
+    "ticker": "TPYP",
+    "asset_description": "Tortoise North American Pipeline Fund",
+    "asset_type": "stock",
+    "tx_type": "purchase",
+    "tx_date": "2026-11-10",
+    "disclosure_date": "",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "owner": "Joint",
+    "filing_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/",
+    "is_amended": false,
+    "days_late": 0,
+    "est_position": 8000,
+    "price_at_trade": 41.22,
+    "current_price": 42.94,
+    "est_return": 4.17
   },
   {
     "id": "0f13147e43db934f",
@@ -571,8 +571,8 @@
     "days_late": 0,
     "est_position": 175000,
     "price_at_trade": 108.01,
-    "current_price": 112.76,
-    "est_return": -4.4
+    "current_price": 112.7,
+    "est_return": -4.34
   },
   {
     "id": "e0b3ad397ad32ab9",
@@ -594,8 +594,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 177.78,
-    "current_price": 136.67,
-    "est_return": -23.12
+    "current_price": 134.85,
+    "est_return": -24.15
   },
   {
     "id": "f551715b177a7a29",
@@ -617,8 +617,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 186.64,
-    "current_price": 136.67,
-    "est_return": -26.77
+    "current_price": 134.85,
+    "est_return": -27.75
   },
   {
     "id": "9ee2459cbd029970",
@@ -640,8 +640,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 83.85,
-    "current_price": 79.69,
-    "est_return": -4.96
+    "current_price": 79.63,
+    "est_return": -5.03
   },
   {
     "id": "d1a8c364daf24567",
@@ -663,8 +663,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 76.86,
-    "current_price": 78.4,
-    "est_return": 2.0
+    "current_price": 77.55,
+    "est_return": 0.9
   },
   {
     "id": "abbe8aa019007abd",
@@ -686,8 +686,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 735.77,
-    "current_price": 732.42,
-    "est_return": 0.46
+    "current_price": 725.85,
+    "est_return": 1.35
   },
   {
     "id": "66b29ef7fe3482b9",
@@ -709,8 +709,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 203.0,
-    "current_price": 166.79,
-    "est_return": -17.84
+    "current_price": 166.28,
+    "est_return": -18.09
   },
   {
     "id": "4a996fdcde131ad7",
@@ -732,8 +732,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 172.33,
-    "current_price": 238.77,
-    "est_return": 38.55
+    "current_price": 235.59,
+    "est_return": 36.71
   },
   {
     "id": "17cf913af88ee6d3",
@@ -755,8 +755,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 108.07,
-    "current_price": 81.58,
-    "est_return": -24.51
+    "current_price": 82.19,
+    "est_return": -23.95
   },
   {
     "id": "90b9adec6e89d526",
@@ -778,8 +778,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 282.35,
-    "current_price": 282.05,
-    "est_return": -0.11
+    "current_price": 281.25,
+    "est_return": -0.39
   },
   {
     "id": "87206d3f82f37f58",
@@ -801,8 +801,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 1036.47,
-    "current_price": 1053.83,
-    "est_return": -1.67
+    "current_price": 1051.37,
+    "est_return": -1.44
   },
   {
     "id": "e1507da1ecee6227",
@@ -824,8 +824,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 288.24,
-    "current_price": 291.99,
-    "est_return": -1.3
+    "current_price": 290.78,
+    "est_return": -0.88
   },
   {
     "id": "769d08d1c80d8ff4",
@@ -847,8 +847,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 655.92,
-    "current_price": 676.52,
-    "est_return": -3.14
+    "current_price": 663.6,
+    "est_return": -1.17
   },
   {
     "id": "22a5ffce32c4ab3e",
@@ -870,8 +870,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 304.99,
-    "current_price": 304.19,
-    "est_return": 0.26
+    "current_price": 299.56,
+    "est_return": 1.78
   },
   {
     "id": "19233975662e3562",
@@ -893,8 +893,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 181.6,
-    "current_price": 136.67,
-    "est_return": -24.74
+    "current_price": 134.85,
+    "est_return": -25.74
   },
   {
     "id": "9c35d23e18466b54",
@@ -916,8 +916,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 6.94,
-    "current_price": 3.42,
-    "est_return": 50.72
+    "current_price": 3.41,
+    "est_return": 50.86
   },
   {
     "id": "e6303f412f7f74a1",
@@ -939,8 +939,8 @@
     "days_late": 0,
     "est_position": 75000,
     "price_at_trade": 33.13,
-    "current_price": 33.21,
-    "est_return": -0.24
+    "current_price": 33.1,
+    "est_return": 0.09
   },
   {
     "id": "7a8b3c0a6ddc4754",
@@ -962,8 +962,8 @@
     "days_late": 0,
     "est_position": 175000,
     "price_at_trade": 28.44,
-    "current_price": 33.21,
-    "est_return": -16.77
+    "current_price": 33.1,
+    "est_return": -16.39
   },
   {
     "id": "9f20e3c1e9b48d09",
@@ -985,8 +985,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 44.84,
-    "current_price": 44.75,
-    "est_return": -0.2
+    "current_price": 44.51,
+    "est_return": -0.74
   },
   {
     "id": "62f082026755028b",
@@ -1008,8 +1008,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 90.2,
-    "current_price": 90.56,
-    "est_return": 0.4
+    "current_price": 89.61,
+    "est_return": -0.65
   },
   {
     "id": "c4494d132f7c36ca",
@@ -1031,8 +1031,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 47.39,
-    "current_price": 47.69,
-    "est_return": -0.63
+    "current_price": 47.34,
+    "est_return": 0.11
   },
   {
     "id": "672b5d8edfc7f653",
@@ -1054,8 +1054,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 93.83,
-    "current_price": 93.83,
-    "est_return": -0.0
+    "current_price": 92.5,
+    "est_return": 1.42
   },
   {
     "id": "17461c057c5b1174",
@@ -1077,8 +1077,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 79.08,
-    "current_price": 82.85,
-    "est_return": -4.77
+    "current_price": 82.14,
+    "est_return": -3.87
   },
   {
     "id": "0f0b1d539b065788",
@@ -1100,8 +1100,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 531.87,
-    "current_price": 462.17,
-    "est_return": 13.1
+    "current_price": 457.31,
+    "est_return": 14.02
   },
   {
     "id": "51555dde8d3bb38e",
@@ -1123,8 +1123,8 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 694.25,
-    "current_price": 705.19,
-    "est_return": -1.58
+    "current_price": 703.13,
+    "est_return": -1.28
   },
   {
     "id": "19b0f6abe00c1ddb",
@@ -1146,7 +1146,7 @@
     "days_late": 0,
     "est_position": 8000,
     "price_at_trade": 339.5,
-    "current_price": 339.98,
-    "est_return": -0.14
+    "current_price": 337.33,
+    "est_return": 0.64
   }
 ]

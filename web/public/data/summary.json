@@ -6,21 +6,21 @@
     "chamber": "senate",
     "total_trades": 43,
     "trades_with_returns": 6,
-    "est_return_1y": 50.88,
+    "est_return_1y": 51.02,
     "win_rate": 100.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "STLN",
       "tx_type": "sale_partial",
       "tx_date": "2026-09-22",
-      "est_return": 51.49,
+      "est_return": 51.63,
       "est_position": 8000
     },
     "worst_trade": {
       "ticker": "STLN",
       "tx_type": "sale_partial",
       "tx_date": "2026-09-23",
-      "est_return": 49.85,
+      "est_return": 50.0,
       "est_position": 8000
     }
   },
@@ -31,21 +31,21 @@
     "chamber": "senate",
     "total_trades": 1,
     "trades_with_returns": 1,
-    "est_return_1y": 13.33,
+    "est_return_1y": 14.0,
     "win_rate": 100.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "GS",
       "tx_type": "sale_partial",
       "tx_date": "2026-11-11",
-      "est_return": 13.33,
+      "est_return": 14.0,
       "est_position": 375000
     },
     "worst_trade": {
       "ticker": "GS",
       "tx_type": "sale_partial",
       "tx_date": "2026-11-11",
-      "est_return": 13.33,
+      "est_return": 14.0,
       "est_position": 375000
     }
   },
@@ -56,21 +56,21 @@
     "chamber": "senate",
     "total_trades": 55,
     "trades_with_returns": 54,
-    "est_return_1y": 2.45,
+    "est_return_1y": 2.44,
     "win_rate": 50.0,
     "unique_tickers": 40,
     "best_trade": {
       "ticker": "GNRC",
       "tx_type": "purchase",
       "tx_date": "2026-11-05",
-      "est_return": 38.55,
+      "est_return": 36.71,
       "est_position": 8000
     },
     "worst_trade": {
       "ticker": "BABA",
       "tx_type": "purchase",
       "tx_date": "2026-11-05",
-      "est_return": -24.51,
+      "est_return": -23.95,
       "est_position": 8000
     }
   },
@@ -81,47 +81,22 @@
     "chamber": "senate",
     "total_trades": 4,
     "trades_with_returns": 4,
-    "est_return_1y": 1.65,
-    "win_rate": 25.0,
+    "est_return_1y": 2.38,
+    "win_rate": 50.0,
     "unique_tickers": 4,
     "best_trade": {
       "ticker": "MSFT",
       "tx_type": "sale_partial",
       "tx_date": "2026-10-21",
-      "est_return": 13.1,
+      "est_return": 14.02,
       "est_position": 8000
     },
     "worst_trade": {
       "ticker": "ZTS",
       "tx_type": "sale_full",
       "tx_date": "2026-10-21",
-      "est_return": -4.77,
+      "est_return": -3.87,
       "est_position": 8000
-    }
-  },
-  {
-    "name": "Sheldon Whitehouse",
-    "party": "D",
-    "state": "",
-    "chamber": "senate",
-    "total_trades": 2,
-    "trades_with_returns": 2,
-    "est_return_1y": 1.21,
-    "win_rate": 50.0,
-    "unique_tickers": 2,
-    "best_trade": {
-      "ticker": "MSFT",
-      "tx_type": "sale_partial",
-      "tx_date": "2026-10-15",
-      "est_return": 13.4,
-      "est_position": 8000
-    },
-    "worst_trade": {
-      "ticker": "AMGN",
-      "tx_type": "sale_full",
-      "tx_date": "2026-10-15",
-      "est_return": -10.98,
-      "est_position": 32500
     }
   },
   {
@@ -131,22 +106,47 @@
     "chamber": "senate",
     "total_trades": 21,
     "trades_with_returns": 1,
-    "est_return_1y": 0.15,
+    "est_return_1y": 2.02,
     "win_rate": 100.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "WMB",
       "tx_type": "sale_full",
       "tx_date": "2026-09-08",
-      "est_return": 0.15,
+      "est_return": 2.02,
       "est_position": 375000
     },
     "worst_trade": {
       "ticker": "WMB",
       "tx_type": "sale_full",
       "tx_date": "2026-09-08",
-      "est_return": 0.15,
+      "est_return": 2.02,
       "est_position": 375000
+    }
+  },
+  {
+    "name": "Sheldon Whitehouse",
+    "party": "D",
+    "state": "",
+    "chamber": "senate",
+    "total_trades": 2,
+    "trades_with_returns": 2,
+    "est_return_1y": 1.96,
+    "win_rate": 50.0,
+    "unique_tickers": 2,
+    "best_trade": {
+      "ticker": "MSFT",
+      "tx_type": "sale_partial",
+      "tx_date": "2026-10-15",
+      "est_return": 14.31,
+      "est_position": 8000
+    },
+    "worst_trade": {
+      "ticker": "AMGN",
+      "tx_type": "sale_full",
+      "tx_date": "2026-10-15",
+      "est_return": -10.38,
+      "est_position": 32500
     }
   },
   {
@@ -221,21 +221,21 @@
     "chamber": "senate",
     "total_trades": 1,
     "trades_with_returns": 1,
-    "est_return_1y": -3.69,
+    "est_return_1y": -4.21,
     "win_rate": 0.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "WFC",
       "tx_type": "purchase",
       "tx_date": "2026-12-01",
-      "est_return": -3.69,
+      "est_return": -4.21,
       "est_position": 32500
     },
     "worst_trade": {
       "ticker": "WFC",
       "tx_type": "purchase",
       "tx_date": "2026-12-01",
-      "est_return": -3.69,
+      "est_return": -4.21,
       "est_position": 32500
     }
   },
@@ -246,21 +246,21 @@
     "chamber": "senate",
     "total_trades": 3,
     "trades_with_returns": 3,
-    "est_return_1y": -7.14,
-    "win_rate": 0.0,
+    "est_return_1y": -6.88,
+    "win_rate": 33.3,
     "unique_tickers": 2,
     "best_trade": {
       "ticker": "SIRI",
       "tx_type": "sale_partial",
       "tx_date": "2026-11-04",
-      "est_return": -0.24,
+      "est_return": 0.09,
       "est_position": 75000
     },
     "worst_trade": {
       "ticker": "SIRI",
       "tx_type": "sale_full",
       "tx_date": "2026-10-29",
-      "est_return": -16.77,
+      "est_return": -16.39,
       "est_position": 175000
     }
   },
@@ -271,21 +271,21 @@
     "chamber": "senate",
     "total_trades": 3,
     "trades_with_returns": 3,
-    "est_return_1y": -24.88,
+    "est_return_1y": -25.88,
     "win_rate": 0.0,
     "unique_tickers": 1,
     "best_trade": {
       "ticker": "NVDA",
       "tx_type": "purchase",
       "tx_date": "2026-11-09",
-      "est_return": -23.12,
+      "est_return": -24.15,
       "est_position": 8000
     },
     "worst_trade": {
       "ticker": "NVDA",
       "tx_type": "purchase",
       "tx_date": "2026-11-07",
-      "est_return": -26.77,
+      "est_return": -27.75,
       "est_position": 8000
     }
   }
